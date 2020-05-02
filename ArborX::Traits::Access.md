@@ -5,8 +5,8 @@ Defined in header [`<ArborX_AccessTraits.hpp>`](https://github.com/arborx/ArborX
 template <typename T, typename Tag, typename Enable=void>
 struct Access;
 ```
-The struct template `ArborX::Traits::Access` tells the [`ArborX::BVH` constructor](https://github.com/arborx/ArborX/blob/master/docs/bounding_volume_hierarchy.md#arborxbvhmemoryspacebvh) how much data to index and how to access that data,
-or [`ArborX::BVH::query()`](https://github.com/arborx/ArborX/blob/master/docs/bounding_volume_hierarchy.md#arborxbvhmemoryspacequery) what predicates to query for.
+The struct template `ArborX::Traits::Access` tells the [`ArborX::BVH` constructor](ArborX%3A%3ABoundingVolumeHierarchy#arborxbvhmemoryspacebvh) how much data to index and how to access that data,
+or [`ArborX::BVH::query()`](ArborX%3A%3ABoundingVolumeHierarchy#arborxbvhmemoryspacequery) what predicates to query for.
 
 ArborX provides the following partial specialization for Kokkos views
 ```C++

@@ -11,7 +11,7 @@ or [`ArborX::BVH::query()`](ArborX%3A%3ABoundingVolumeHierarchy#arborxbvhmemorys
 ArborX provides the following partial specialization for Kokkos views
 ```C++
 template <typename View, typename Tag>
-Access<View, Tag, std::enable_if_t<Kokkos::is_view<View>::value>>;
+Access<View, Tag, std::enable_if_t<Kokkos::is_view<View>{}>>;
 ```
 
 ```C++

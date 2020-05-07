@@ -10,9 +10,6 @@ jobs:
       with:
         persist-credentials: false
         fetch-depth: 0
-    - name: Band-Aid
-      run: |
-        git config --local --unset-all "http.https://github.com/.extraheader"
     - name: Deploy wiki please
       uses: ad-m/github-push-action@master
       with:

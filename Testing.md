@@ -1,0 +1,15 @@
+
+Build | `CUDA-10.1-NVCC-CUDA-AWARE-MPI` | `CUDA-10.1-NVCC` | `CUDA-9.2-Clang` | `Clang` | `PGI`
+--- | --- | --- | --- | --- | ---
+Kokkos | 3.1.00 | 3.1.00 | 3.1.00 | 3.1.00 | 3.1.00
+Serial | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+OpenMP | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark: | :heavy_check_mark:
+Cuda | 10.1 | 10.1 | 9.2
+MPI | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+OpenMPI | 3.1.3 | 3.1.3 | 3.1.3 | 3.1.3 | 3.1.3
+CUDA-aware | :heavy_check_mark:
+Compiler | nvcc_wrapper | nvcc_wrapper | clang-7.0 | clang-7.0 | pgi 19.4
+Clang-Tidy | | | | :heavy_check_mark:
+CMake | 3.13.4 | 3.13.4 | 3.13.4 | 3.13.4 | 3.13.4
+Boost | 1.67.0 | 1.67.0 | 1.67.0 | 1.67.0 | 1.71.0
+Benchmark | 1.4.1 | 1.4.1 | 1.4.1 | 1.4.1 | 1.4.1

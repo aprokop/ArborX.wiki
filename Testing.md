@@ -1,10 +1,10 @@
 
-Build | `CUDA-10.1-NVCC-CUDA-AWARE-MPI` | `CUDA-10.1-NVCC` | `CUDA-9.2-Clang` | `Clang` | `PGI`
+Build | `CUDA-9.2-NVCC-CUDA-AWARE-MPI` | `CUDA-10.2-NVCC` | `CUDA-10.0-Clang` | `Clang` | `PGI`
 --- | --- | --- | --- | --- | ---
 Kokkos | 3.1.00 | 3.1.00 | 3.1.00 | 3.1.00 | 3.1.00
-Serial | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
-OpenMP | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark: | :heavy_check_mark:
-Cuda | 10.1 | 10.1 | 9.2
+Serial | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark:
+OpenMP | | :heavy_check_mark: | | :heavy_check_mark: | :heavy_check_mark:
+Cuda | 9.2 | 10.2 | 10.0
 MPI | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 OpenMPI | 3.1.3 | 3.1.3 | 3.1.3 | 3.1.3 | 3.1.3
 CUDA-aware | :heavy_check_mark:

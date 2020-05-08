@@ -15,4 +15,4 @@ Boost | 1.67.0 | 1.67.0 | 1.67.0 | 1.67.0 | 1.71.0
 Benchmark | 1.4.1 | 1.4.1 | 1.4.1 | 1.4.1 | 1.4.1
 
 ### Known issues
-LLVM 10.0.0 with CUDA-9.2
+LLVM 10.0.0 with CUDA-9.2 (LLVM 7.0.1 with CUDA-9.2 is fine)

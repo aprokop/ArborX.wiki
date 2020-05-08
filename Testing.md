@@ -15,4 +15,4 @@ Boost | 1.67.0 | 1.67.0 | 1.67.0 | 1.67.0 | 1.71.0
 Benchmark | 1.4.1 | 1.4.1 | 1.4.1 | 1.4.1 | 1.4.1
 
 ### Known issues
-LLVM 10.0.0 with CUDA-9.2 (LLVM 7.0.1 with CUDA-9.2 is fine)
+LLVM 10.0.0 fails with CUDA-9.2 due to a `ptx` issue (also producing warnings like ` Instruction 'shfl' without '.sync' may produce unpredictable results on sm_70 and later architectures` despite not using `__shfl` anywhere. However, LLVM 7.0.1 with CUDA-9.2 works fine.

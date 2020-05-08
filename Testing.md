@@ -1,10 +1,10 @@
 
-Build | `CUDA-10.1-NVCC-CUDA-AWARE-MPI` | `CUDA-10.1-NVCC` | `CUDA-9.2-Clang` | `Clang` | `PGI`
+Build | `CUDA-9.2-NVCC-CUDA-AWARE-MPI` | `CUDA-10.2-NVCC` | `CUDA-10.0-Clang` | `Clang` | `PGI`
 --- | --- | --- | --- | --- | ---
 Kokkos | 3.1.00 | 3.1.00 | 3.1.00 | 3.1.00 | 3.1.00
-Serial | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
-OpenMP | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark: | :heavy_check_mark:
-Cuda | 10.1 | 10.1 | 9.2
+Serial | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark:
+OpenMP | | :heavy_check_mark: | | :heavy_check_mark: | :heavy_check_mark:
+Cuda | 9.2 | 10.2 | 10.0
 MPI | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 OpenMPI | 3.1.3 | 3.1.3 | 3.1.3 | 3.1.3 | 3.1.3
 CUDA-aware | :heavy_check_mark:
@@ -13,3 +13,6 @@ Clang-Tidy | | | | :heavy_check_mark:
 CMake | 3.13.4 | 3.13.4 | 3.13.4 | 3.13.4 | 3.13.4
 Boost | 1.67.0 | 1.67.0 | 1.67.0 | 1.67.0 | 1.71.0
 Benchmark | 1.4.1 | 1.4.1 | 1.4.1 | 1.4.1 | 1.4.1
+
+### Known issues
+LLVM 10.0.0 fails with CUDA-9.2 due to a `ptx` issue (also producing warnings like ` Instruction 'shfl' without '.sync' may produce unpredictable results on sm_70 and later architectures` despite not using `__shfl` anywhere. However, LLVM 7.0.1 with CUDA-9.2 works fine.

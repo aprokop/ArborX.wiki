@@ -13,3 +13,6 @@ Clang-Tidy | | | | :heavy_check_mark:
 CMake | 3.13.4 | 3.13.4 | 3.13.4 | 3.13.4 | 3.13.4
 Boost | 1.67.0 | 1.67.0 | 1.67.0 | 1.67.0 | 1.71.0
 Benchmark | 1.4.1 | 1.4.1 | 1.4.1 | 1.4.1 | 1.4.1
+
+### Known issues
+LLVM 10.0.0 with CUDA-9.2

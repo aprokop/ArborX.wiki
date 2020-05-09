@@ -8,7 +8,8 @@ Cuda | 9.2 | 10.2 | 10.0
 MPI | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 OpenMPI | 3.1.3 | 3.1.3 | 3.1.3 | 3.1.3 | 3.1.3
 CUDA-aware | :heavy_check_mark:
-Compiler | nvcc_wrapper | nvcc_wrapper | clang-7.0 | clang-7.0 | pgi 19.4
+CXX compiler | nvcc_wrapper | nvcc_wrapper | clang++ | clang++ | pgc++
+Compiler ID | GNU 7.4.0 | GNU 7.4.0 | Clang 10.0.0 | Clang 10.0.0 | PGI 19.4.0
 Clang-Tidy | | | | :heavy_check_mark:
 CMake | 3.13.4 | 3.13.4 | 3.13.4 | 3.13.4 | 3.13.4
 Boost | 1.67.0 | 1.67.0 | 1.67.0 | 1.67.0 | 1.71.0

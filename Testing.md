@@ -1,3 +1,4 @@
+<img src="https://www.jenkins.io/images/logos/stay-safe/stay-safe.png" width="100">
 
 Build | `CUDA-9.2-NVCC-CUDA-AWARE-MPI` | `CUDA-10.2-NVCC` | `CUDA-10.0-Clang` | `Clang` | `PGI`
 --- | --- | --- | --- | --- | ---

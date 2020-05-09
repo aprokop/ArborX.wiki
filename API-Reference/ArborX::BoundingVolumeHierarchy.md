@@ -25,17 +25,10 @@ Member type | Definition
 `bounding_volume_type` | `ArborX::Box`
 
 ## Member functions
-[`(constructor)`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3ABoundingVolumeHierarchy)
-: constructs the tree data structure.
-
-[`size`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Asize)
-: returns the number of leaves stored in the tree.
-
-[`empty`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Aempty)
-: checks whether the tree has no leaves.
-
-[`bounds`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Abounds)
-: returns a bounding volume able to contain all leaves stored in the tree.
-
-[`query`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Aquery)
-: finds all leaves that satisfy given predicates, e.g. nearest to a point or intersecting with a box or a sphere.
+| | |
+|-|-|
+|[`(constructor)`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3ABoundingVolumeHierarchy)| constructs the tree data structure|
+|[`size`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Asize)|returns the number of leaves stored in the tree|
+|[`empty`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Aempty)|checks whether the tree has no leaves|
+|[`bounds`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Abounds)|returns a bounding volume able to contain all leaves stored in the tree|
+|[`query`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Aquery)|finds all leaves that satisfy given predicates, e.g. nearest to a point or intersecting with a box or a sphere|

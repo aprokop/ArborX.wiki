@@ -63,7 +63,7 @@ Output
 (0,0,0) - (999,999,999)
 ```
 ## See also
-[`query`](ArborX%3a%3aBoundingVolumeHierarchy%3a%3aquery)
+[`query`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Aquery)
 : search for all primitives that meet some predicates.  
-[`bounds`](ArborX%3a%3aBoundingVolumeHierarchy%3a%3abounds)
+[`bounds`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Abounds)
 : returns the bounding volume that contains all leaves.

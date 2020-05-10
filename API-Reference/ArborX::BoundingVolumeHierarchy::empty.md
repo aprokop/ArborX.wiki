@@ -12,5 +12,5 @@ Checks if the tree has no leaves.
 ## Complexity
 Constant.
 ## See also
-[`size`](ArborX%3a%3aBoundingVolumeHierarchy%3a%3asize)
+[`size`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Asize)
 : returns the number of leaves.

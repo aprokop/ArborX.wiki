@@ -32,10 +32,10 @@ Member type | Description
 `memory_space` | A valid Kokkos memory space
 
 ## Static member functions
-[`size`](#arborxtraitsaccessttagsize)
-: returns the number of elements  
-[`get`](#arborxtraitsaccessttagget)
-: access the specified element.
+| | |
+|-|-|
+|[`size`](#arborxtraitsaccessttagsize)|returns the number of elements|
+|[`get`](#arborxtraitsaccessttagget)|access the specified element|
 
 ## Example
 ```C++

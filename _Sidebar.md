@@ -6,6 +6,6 @@
   * [[Predicates]]
     * [[ArborX::nearest]]
     * [[ArborX::intersects]]
-  * [Access traits](ArborX%3A%3ATraits%3A%3AAccess)
+  * [Access traits](ArborX%3A%3AAccessTraits)
   * Callbacks
 * **[[Testing]]**

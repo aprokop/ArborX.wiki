@@ -2,7 +2,7 @@
 
 # `ArborX::BVH<MemorySpace>::size()`
 ```C++
-size_type size() const noexcept;
+KOKKOS_FUNCTION size_type size() const noexcept;
 ```
 Returns the number of leaves in the tree.
 ## Parameters

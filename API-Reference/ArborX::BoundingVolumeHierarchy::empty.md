@@ -2,7 +2,7 @@
 
 # `ArborX::BVH<MemorySpace>::empty()`
 ```C++
-bool empty() const noexcept;
+KOKKOS_FUNCTION bool empty() const noexcept;
 ```
 Checks if the tree has no leaves.
 ## Parameters

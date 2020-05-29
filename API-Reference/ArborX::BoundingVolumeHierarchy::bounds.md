@@ -2,7 +2,7 @@
 
 # `ArborX::BVH<MemorySpace>::bounds()`
 ```C++
-bounding_volume_type bounds() const noexcept;
+KOKKOS_FUNCTION bounding_volume_type bounds() const noexcept;
 ```
 Returns the smallest axis-aligned box able to contain all leaves stored in the tree.
 ## Parameters

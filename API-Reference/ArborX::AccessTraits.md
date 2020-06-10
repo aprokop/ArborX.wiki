@@ -1,17 +1,17 @@
-# `ArborX::Traits::Access`
+# `ArborX::AccessTraits`
 Defined in header [`<ArborX_AccessTraits.hpp>`](https://github.com/arborx/ArborX/blob/master/src/details/ArborX_AccessTraits.hpp)
 
 ```C++
 template <typename T, typename Tag, typename Enable=void>
-struct Access;
+struct AccessTraits;
 ```
-The struct template `ArborX::Traits::Access` tells the [`ArborX::BVH` constructor](ArborX%3A%3ABoundingVolumeHierarchy#arborxbvhmemoryspacebvh) how much data to index and how to access that data,
+The struct template `ArborX::AccessTraits` tells the [`ArborX::BVH` constructor](ArborX%3A%3ABoundingVolumeHierarchy#arborxbvhmemoryspacebvh) how much data to index and how to access that data,
 or [`ArborX::BVH::query()`](ArborX%3A%3ABoundingVolumeHierarchy#arborxbvhmemoryspacequery) what predicates to query for.
 
 ArborX provides the following partial specialization for Kokkos views
 ```C++
 template <typename View, typename Tag>
-Access<View, Tag, std::enable_if_t<Kokkos::is_view<View>{}>>;
+AccessTraits<View, Tag, std::enable_if_t<Kokkos::is_view<View>{}>>;
 ```
 
 ```C++
@@ -62,10 +62,8 @@ struct NearestToOrigin
 
 namespace ArborX
 {
-namespace Traits
-{
 template <>
-struct Access<PointCloud, PrimitivesTag>
+struct AccessTraits<PointCloud, PrimitivesTag>
 {
   static std::size_t size(PointCloud const &cloud) { return cloud.N; }
   KOKKOS_FUNCTION static Point get(PointCloud const &cloud,
@@ -77,7 +75,7 @@ struct Access<PointCloud, PrimitivesTag>
 };
 
 template <>
-struct Access<NearestToOrigin, PredicatesTag>
+struct AccessTraits<NearestToOrigin, PredicatesTag>
 {
   static std::size_t size(NearestToOrigin const &) { return 1; }
   KOKKOS_FUNCTION static auto get(NearestToOrigin const &d, std::size_t)
@@ -86,7 +84,6 @@ struct Access<NearestToOrigin, PredicatesTag>
   }
   using memory_space = Kokkos::CudaSpace;
 };
-} // namespace Traits
 } // namespace ArborX
 
 int main(int argc, char *argv[])
@@ -129,7 +126,7 @@ Output
 0 4
 ```
 
-# `ArborX::Traits::Access<T,Tag>::size`
+# `ArborX::AccessTraits<T,Tag>::size`
 ```C++
 static size_type size(T const& data);
 ```
@@ -139,7 +136,7 @@ static size_type size(T const& data);
 ## Returns
 The number of primitives if the second template argument is `PrimitivesTag` or the number of queries to perform if it is `PredicatesTag`.
 
-# `ArborX::Traits::Access<T,Tag>::get`
+# `ArborX::AccessTraits<T,Tag>::get`
 ```C++
 KOKKOS_FUNCTION static context_dependent get(T const& data, size_type pos);
 ```

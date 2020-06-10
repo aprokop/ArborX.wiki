@@ -15,12 +15,12 @@ BVH(ExecutionSpace const& space, Primitives const& primitives); // (2)
 `primitives`
 : geometrical objects one wishes to index.
 #### Type requirements
-A specialization of [`ArborX::Traits::Access`](ArborX%3A%3ATraits%3A%3AAccess#arborxtraitsaccess) must match `Primitives` as the first template argument and `PrimitivesTag` as second argument.  
-The return type of `ArborX::Traits::Access<Primitives,PrimitivesTag>::get()` must decay either to `ArborX::Point` or `ArborX::Box`.
+A specialization of [`ArborX::AccessTraits`](ArborX%3A%3AAccessTraits) must match `Primitives` as the first template argument and `PrimitivesTag` as second argument.  
+The return type of `ArborX::AccessTraits<Primitives,PrimitivesTag>::get()` must decay either to `ArborX::Point` or `ArborX::Box`.
 ArborX provides specializations for Kokkos views but a user may specialize it for their types.
 
 ## Complexity
-$O(N log(N))$, where `N = ArborX::Traits::Access<Primitives,PrimitivesTag>::size(primitives)` is the number of primitives passed to the constructor.
+$O(N log(N))$, where `N = ArborX::AccessTraits<Primitives,PrimitivesTag>::size(primitives)` is the number of primitives passed to the constructor.
 ## Exceptions
 Memory allocation with Kokkos may throw.
 ## Notes

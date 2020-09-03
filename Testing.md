@@ -8,7 +8,7 @@ OpenMP | | :heavy_check_mark: | | :heavy_check_mark: | :heavy_check_mark: |
 POSIX Threads | | | :heavy_check_mark: | | |
 Cuda | 9.2 | 10.2 | 10.0
 HIP | | | | | | 3.5.0
-MPI | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+MPI | :heavy_check_mark: | :heavy_check_mark: |  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 OpenMPI | 3.1.3 | 3.1.3 | 3.1.3 | 3.1.3 | 3.1.3 | 3.1.3
 CUDA-aware | :heavy_check_mark:
 CXX compiler | nvcc_wrapper | nvcc_wrapper | clang++ | clang++ | pgc++ | hipcc

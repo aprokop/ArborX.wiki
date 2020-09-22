@@ -7,4 +7,4 @@ Class member views are labelled `ArborX::ClassName::view_label`. All other views
 
 ## Profiling and parallel region labels
 
-Profiling and parallel regions are labelled after the function they are in as `ArborX::function::region_label` (if the function is a class member function, it must include the class name).
+Profiling and parallel regions are labeled after the function they are in as `ArborX::function::region_label` (if the function is a class member function, it must include the class name).

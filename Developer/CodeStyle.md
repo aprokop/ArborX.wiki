@@ -3,6 +3,7 @@
 The following code style was adopted in ArborX:
 
 - Code format from `.clang-format` (with clang-7)
+- East const (`int const* ptr;`)
 - Camel case template parameters (`TemplateType`)
 - Camel case class names (`ClassName`)
 - Lower camel case function names (`functionName`)

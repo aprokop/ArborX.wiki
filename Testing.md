@@ -15,7 +15,7 @@ CUDA-aware | :heavy_check_mark:
 CXX compiler | nvcc_wrapper | nvcc_wrapper | clang++ | clang++ | pgc++ | hipcc | clang++
 Compiler ID | GNU 7.4.0 | GNU 7.4.0 | Clang 10.0.0 | Clang 10.0.0 | PGI 19.4.0 | Clang 12.0.0 | Clang 12.0.0
 Clang-Tidy | | | | :heavy_check_mark: |
-CMake | 3.13.4 | 3.13.4 | 3.13.4 | 3.13.4 | 3.13.4 | 3.13.4 | 3.19.0
+CMake | 3.13.4 | 3.13.4 | 3.13.4 | 3.13.4 | 3.13.4 | 3.18.5 | 3.19.0
 Boost | 1.67.0 | 1.67.0 | 1.67.0 | 1.67.0 | 1.71.0 | 1.72.0 | 1.72.0
 Benchmark | 1.4.1 | 1.4.1 | 1.4.1 | 1.4.1 | 1.4.1  | 1.5.0 | 1.5.0
 

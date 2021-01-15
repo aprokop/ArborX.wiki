@@ -60,10 +60,8 @@ struct NearestToOrigin
   int k;
 };
 
-namespace ArborX
-{
 template <>
-struct AccessTraits<PointCloud, PrimitivesTag>
+struct ArborX::AccessTraits<PointCloud, ArborX::PrimitivesTag>
 {
   static std::size_t size(PointCloud const &cloud) { return cloud.N; }
   KOKKOS_FUNCTION static Point get(PointCloud const &cloud,
@@ -75,7 +73,7 @@ struct AccessTraits<PointCloud, PrimitivesTag>
 };
 
 template <>
-struct AccessTraits<NearestToOrigin, PredicatesTag>
+struct ArborX::AccessTraits<NearestToOrigin, ArborX::PredicatesTag>
 {
   static std::size_t size(NearestToOrigin const &) { return 1; }
   KOKKOS_FUNCTION static auto get(NearestToOrigin const &d, std::size_t)
@@ -84,7 +82,6 @@ struct AccessTraits<NearestToOrigin, PredicatesTag>
   }
   using memory_space = Kokkos::CudaSpace;
 };
-} // namespace ArborX
 
 int main(int argc, char *argv[])
 {

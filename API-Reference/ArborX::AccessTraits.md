@@ -60,14 +60,15 @@ struct NearestToOrigin
   int k;
 };
 
-namespace ArborX
-{
 template <>
-struct AccessTraits<PointCloud, PrimitivesTag>
+struct ArborX::AccessTraits<PointCloud, ArborX::PrimitivesTag>
 {
-  static std::size_t size(PointCloud const &cloud) { return cloud.N; }
-  KOKKOS_FUNCTION static Point get(PointCloud const &cloud,
-                                   std::size_t i)
+  static KOKKOS_FUNCTION std::size_t size(PointCloud const &cloud)
+  {
+    return cloud.N;
+  }
+  static KOKKOS_FUNCTION static ArborX::Point get(PointCloud const &cloud,
+                                                  std::size_t i)
   {
     return {{cloud.d_x[i], cloud.d_y[i], cloud.d_z[i]}};
   }
@@ -75,16 +76,18 @@ struct AccessTraits<PointCloud, PrimitivesTag>
 };
 
 template <>
-struct AccessTraits<NearestToOrigin, PredicatesTag>
+struct ArborX::AccessTraits<NearestToOrigin, ArborX::PredicatesTag>
 {
-  static std::size_t size(NearestToOrigin const &) { return 1; }
-  KOKKOS_FUNCTION static auto get(NearestToOrigin const &d, std::size_t)
+  static KOKKOS_FUNCTION std::size_t size(NearestToOrigin const &)
   {
-    return nearest(Point{{0, 0, 0}}, d.k);
+    return 1;
+  }
+  static KOKKOS_FUNCTION auto get(NearestToOrigin const &d, std::size_t)
+  {
+    return ArborX::nearest(ArborX::Point{{0, 0, 0}}, d.k);
   }
   using memory_space = Kokkos::CudaSpace;
 };
-} // namespace ArborX
 
 int main(int argc, char *argv[])
 {
@@ -128,7 +131,7 @@ Output
 
 # `ArborX::AccessTraits<T,Tag>::size`
 ```C++
-static size_type size(T const& data);
+static KOKKOS_FUNCTION size_type size(T const& data);
 ```
 ## Parameters
 `data`
@@ -138,7 +141,7 @@ The number of primitives if the second template argument is `PrimitivesTag` or t
 
 # `ArborX::AccessTraits<T,Tag>::get`
 ```C++
-KOKKOS_FUNCTION static context_dependent get(T const& data, size_type pos);
+static KOKKOS_FUNCTION context_dependent get(T const& data, size_type pos);
 ```
 If `std::is_same<Tag,PrimitimesTag>::value` is `true`, the return value type must either decay to `ArborX::Point` or to `ArborX::Box`.
 

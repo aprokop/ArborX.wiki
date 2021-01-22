@@ -1,4 +1,4 @@
-[`ArborX`](Home) / [`ArborX::BVH`](ArborX%3A%3ABoundingVolumeHierarchy)
+[`ArborX`](Home) / [Spatial indexes](SpatialIndexes) / [`ArborX::BVH`](ArborX%3A%3ABoundingVolumeHierarchy)
 
 # `ArborX::BVH<MemorySpace>::empty()`
 ```C++

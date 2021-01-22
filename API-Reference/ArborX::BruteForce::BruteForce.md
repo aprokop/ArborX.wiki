@@ -1,13 +1,13 @@
-[`ArborX`](Home) / [`ArborX::BVH`](ArborX%3A%3ABoundingVolumeHierarchy)
+[`ArborX`](Home) / [Spatial indexes](SpatialIndexes) / [`ArborX::BruteForce`](ArborX%3A%3ABruteForce)
 
-# `ArborX::BVH<MemorySpace>::BVH`
+# `ArborX::BruteForce<MemorySpace>::BruteForce`
 ```C++
-BVH() noexcept; // (1)
+BruteForce() noexcept; // (1)
 
 template <typename ExecutionSpace, typename Primitives>
-BVH(ExecutionSpace const& space, Primitives const& primitives); // (2)
+BruteForce(ExecutionSpace const& space, Primitives const& primitives); // (2)
 ```
-1) Default constructor.  Constructs an empty tree.  
+1) Default constructor.  Constructs an empty data structure.  
 2) Constructs a bounding volume hierarchy from the given data source.
 ## Parameters
 `space`
@@ -15,12 +15,13 @@ BVH(ExecutionSpace const& space, Primitives const& primitives); // (2)
 `primitives`
 : geometrical objects one wishes to index.
 #### Type requirements
-A specialization of [`ArborX::AccessTraits`](ArborX%3A%3AAccessTraits) must match `Primitives` as the first template argument and `PrimitivesTag` as second argument.  
-The return type of `ArborX::AccessTraits<Primitives,PrimitivesTag>::get()` must decay either to `ArborX::Point` or `ArborX::Box`.
+* `MemorySpace` must be accessible from `ExecutionSpace`. (`Kokkos::SpaceAccessibility<ExecutionSpace, MemorySpace>::accessible` must be `true`.)
+* A specialization of [`ArborX::AccessTraits`](ArborX%3A%3AAccessTraits) must match `Primitives` as the first template argument and `ArborX::PrimitivesTag` as second argument.  
+* The return type of `ArborX::AccessTraits<Primitives,ArborX::PrimitivesTag>::get()` must decay either to `ArborX::Point` or `ArborX::Box`.
 ArborX provides specializations for Kokkos views but a user may specialize it for their types.
 
 ## Complexity
-$O(N log(N))$, where `N = ArborX::AccessTraits<Primitives,PrimitivesTag>::size(primitives)` is the number of primitives passed to the constructor.
+*O(N)*, where *N* is the number of primitives passed to the constructor (`ArborX::AccessTraits<Primitives,ArborX::PrimitivesTag>::size(primitives)`).
 ## Exceptions
 Memory allocation with Kokkos may throw.
 ## Notes

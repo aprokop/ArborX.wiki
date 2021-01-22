@@ -1,3 +1,5 @@
+[`ArborX`](Home) / [Spatial indexes](SpatialIndexes)
+
 # `ArborX::BruteForce`
 Defined in header [`<ArborX_BruteForce.hpp>`](https://github.com/arborx/ArborX/blob/master/src/ArborX_BruteForce.hpp)
 ```C++
@@ -5,7 +7,7 @@ template <typename MemorySpace>
 class BruteForce;
 ```
 
-The class template `ArborX::BruteForce` is a tree data structure that can be used to accelerate the search for geometrical objects in space.
+The class template `ArborX::BruteForce` is a data structure that can be used to search for geometrical objects in space.  When performing queries, it checks all primitives against all predicates.
 
 ## Template parameter
 `MemorySpace`
@@ -21,7 +23,7 @@ Member type | Definition
 ## Member functions
 | | |
 |-|-|
-|[`(constructor)`](ArborX%3A%3ABruteForce%3A%3ABruteForce)| constructs the tree data structure|
+|[`(constructor)`](ArborX%3A%3ABruteForce%3A%3ABruteForce)|constructs the data structure|
 |[`size`](ArborX%3A%3ABruteForce%3A%3Asize)|returns the number of elements stored in the data structure|
 |[`empty`](ArborX%3A%3ABruteForce%3A%3Aempty)|checks whether the data structure has no elements|
 |[`bounds`](ArborX%3A%3ABruteForce%3A%3Abounds)|returns a bounding volume able to contain all elements stored in the data structure|

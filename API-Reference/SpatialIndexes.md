@@ -2,7 +2,7 @@
 
 ArborX provides data structures called spatial indexes which may be used to accelerate searching for objects in space.
 
-Currently, only two spatial indexes are implemented.
+Current version of ArborX implements two spatial indexes.
 
 [ArborX::BoundingVolumeHierarchy](ArborX%3A%3ABoundingVolumeHierarchy)
 

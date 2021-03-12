@@ -23,8 +23,10 @@ void query(ExecutionSpace const& space,
            Offsets& offsets) const; // (3)
 ```
 
-1. Finds all primitives meeting the passed predicates and invoke the callback when a primitive meets a predicate
+1. Executes callbacks on all found results
 
+For spatial predicates, the call finds all primitives meeting the passed
+predicates, invoking the callback when a primitive meets a predicate.
 Conceptually equivalent to
 ```C++
 for (auto predicate : predicates)
@@ -32,6 +34,16 @@ for (auto predicate : predicates)
     if (predicate(primitive))
       callback(predicate, primitive);
 ```
+
+For nearest predicates, the call finds the specified number of the nearest
+primitives for each predicate, and invokes callback on those results.
+Conceptually equivalent to
+```C++
+for (auto predicate : predicates)
+  for (auto primitive : k_nearest_ primitives_of_predicate)
+    callback(predicate, primitive);
+```
+
 2. Finds all primitives meeting the predicates and record results in `{indices, offsets`}.
 `indices` stores the indices of the objects that satisfy the predicates.
 `offsets` stores the locations in the `indices` view that start a predicate, that is, `predicates(i)` is satisfied by `primitives(indices(j))` for `offsets(i) <= j < offsets(i+1)`.

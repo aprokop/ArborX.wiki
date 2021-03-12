@@ -27,44 +27,9 @@ Memory allocation with Kokkos may throw.
 ## Notes
 
 ## Example
-```C++
-#include <ArborX_LinearBVH.hpp>
 
-#include <Kokkos_Core.hpp>
-
-#include <iostream>
-
-std::ostream &operator<<(std::ostream &os, ArborX::Point const &p)
-{
-  os << '(' << p[0] << ',' << p[1] << ',' << p[2] << ')';
-  return os;
-}
-
-int main(int argc, char *argv[])
-{
-  Kokkos::ScopeGuard guard(argc, argv);
-
-  Kokkos::View<ArborX::Point *> cloud("point_cloud", 1000);
-  Kokkos::parallel_for(1000, KOKKOS_LAMBDA(int i) {
-    cloud[i] = {{(float)i, (float)i, (float)i}};
-  });
-
-  using memory_space = decltype(cloud)::memory_space; // where to store the tree
-  using execution_space = decltype(cloud)::execution_space; // where to execute code
-  ArborX::BVH<memory_space> bvh{execution_space{}, cloud};
-
-  auto const box = bvh.bounds();
-  std::cout << box.minCorner() << " - " << box.maxCorner() << '\n';
-
-  return 0;
-}
-```
-Output
-```
-(0,0,0) - (999,999,999)
-```
 ## See also
 [`query`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Aquery)
 : search for all primitives that meet some predicates.  
 [`bounds`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Abounds)
-: returns the bounding volume that contains all leaves.
+: returns the box that contains all leaves.

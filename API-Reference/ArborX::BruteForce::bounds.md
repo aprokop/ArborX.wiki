@@ -2,13 +2,13 @@
 
 # `ArborX::BruteForce<MemorySpace>::bounds()`
 ```C++
-KOKKOS_FUNCTION bounding_volume_type bounds() const noexcept;
+KOKKOS_FUNCTION Box bounds() const noexcept;
 ```
 Returns the smallest axis-aligned box able to contain all elements stored in the data structure.
 ## Parameters
 (none)
 ## Return value
-The smallest bounding volume that contains all elements stored in the data structure or an invalid bounding volume if the data structure is empty.
+The smallest axis-aligned bounding box that contains all elements stored in the data structure or an invalid bounding volume if the data structure is empty.
 ## Complexity
 Constant.
 ## See also

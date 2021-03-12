@@ -1,3 +1,5 @@
+[`ArborX`](Home)
+
 # `ArborX::nearest`, `ArborX::intersects`
 Defined in header [`<ArborX_Predicates.hpp>`](https://github.com/arborx/ArborX/blob/master/src/details/ArborX_Predicates.hpp)
 
@@ -8,4 +10,4 @@ Defined in header [`<ArborX_Predicates.hpp>`](https://github.com/arborx/ArborX/b
 [ArborX::nearest](ArborX%3A%3Anearest)
 
 ## See also
-[`ArborX::BVH<DeviceType>::query()`](Arborx%3A%3ABoundingVolumeHierarchy%3A%3Aquery)
+[`ArborX::BVH<MemorySpace>::query()`](Arborx%3A%3ABoundingVolumeHierarchy%3A%3Aquery)

@@ -1,3 +1,5 @@
+[`ArborX`](Home)
+
 # `ArborX::AccessTraits`
 Defined in header [`<ArborX_AccessTraits.hpp>`](https://github.com/arborx/ArborX/blob/master/src/details/ArborX_AccessTraits.hpp)
 
@@ -137,7 +139,7 @@ static KOKKOS_FUNCTION size_type size(T const& data);
 `data`
 : data argument passed to the `ArborX::BVH<MemorySpace>::BVH` constructor or `ArborX::BVH<MemorySpace>::query()`
 ## Returns
-The number of primitives if the second template argument is `PrimitivesTag` or the number of queries to perform if it is `PredicatesTag`.
+The number of primitives if the second template argument is `ArborX::PrimitivesTag` or the number of queries to perform if it is `ArborX::PredicatesTag`.
 
 # `ArborX::AccessTraits<T,Tag>::get`
 ```C++

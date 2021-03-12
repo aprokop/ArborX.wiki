@@ -17,3 +17,4 @@ Generate a nearest predicate to perform a k-nearest neighbors search with `Arbor
 ## Example
 ```C++
 auto nearest_five_to_origin_pred = ArborX::nearest(ArborX::Point{0, 0, 0}, 5);
+```

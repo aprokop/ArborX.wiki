@@ -1,12 +1,13 @@
 * **[[Home]]**
 * **[[Build]]**
 * **API reference**
-  * Tree structures
+  * [Spatial indexes](SpatialIndexes)
     * [ArborX::BVH](ArborX%3A%3ABoundingVolumeHierarchy)
+    * [[ArborX::BruteForce]]
   * [[Predicates]]
     * [[ArborX::nearest]]
     * [[ArborX::intersects]]
   * [Access traits](ArborX%3A%3AAccessTraits)
-  * Callbacks
+  * [[Callbacks]]
 * **[[Testing]]**
 * **[Code Style](CodeStyle)**

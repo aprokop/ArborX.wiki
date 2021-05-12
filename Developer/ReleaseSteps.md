@@ -6,8 +6,10 @@
 4. Create release branch `arborx-a.b`.
 5. Update `ARBORX_VERSION_STRING` in the `master` branch.
 6. Update `ARBORX_VERSION_STRING` in the release branch.
-7. Test release branch with Spack.
-8. Create GitHub release from the release branch.
-9. Create Spack PR to include new release.
-10. After merging Spack PR, notify xSDK to update ArborX version.
-11. Celebrate!
+7. Update hard-coded version in `examples/CMakeLists.txt` in the `master`
+   branch.
+8. Test release branch with Spack.
+9. Create GitHub release from the release branch.
+10. Create Spack PR to include new release.
+11. After merging Spack PR, notify xSDK to update ArborX version.
+12. Celebrate!

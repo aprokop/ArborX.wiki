@@ -13,9 +13,10 @@ The build instructions for the Kokkos library can be found
 ArborX requires Kokkos CMake build to have `Kokkos_ENABLE_CUDA_LAMBDA=ON` if
 `Kokkos_ENABLE_CUDA=ON`.
 
-For example, to build Kokkos with three backends (Serial, OpenMP and CUDA) for
-POWER9 CPU and Nvidia Volta GPU (CUDA CC 7.0), configure it with
-```CMake
+### Example: [OLCF Summit](https://docs.olcf.ornl.gov/systems/summit_user_guide.html)
+To build Kokkos on Summit (POWER9 CPU and Nvidia V100 GPU) with three backends
+(Serial, OpenMP and CUDA), configure it with
+```shell
 OPTIONS=(
     -D CMAKE_INSTALL_PREFIX="${KOKKOS_INSTALL_DIR}"
     -D CMAKE_CXX_COMPILER="${KOKKOS_SOURCE_DIR}/bin/nvcc_wrapper"
@@ -24,7 +25,22 @@ OPTIONS=(
     -D Kokkos_ENABLE_CUDA=ON
         -D Kokkos_ENABLE_CUDA_LAMBDA=ON
     -D Kokkos_ARCH_POWER9=ON
-    -D Kokkos_ARCH_Volta70=ON
+    -D Kokkos_ARCH_VOLTA70=ON
+    )
+cmake "${OPTIONS[@]}" "${KOKKOS_SOURCE_DIR:-../}"
+```
+
+### Example: [OLCF Spock](https://docs.olcf.ornl.gov/systems/spock_quick_start_guide.html)
+To build Kokkos on Spock (AMD EPYC 7622 CPU with AMD MI100 GPU) with two backends
+(OpenMP and HIP), configure it with
+```shell
+OPTIONS=(
+    -D CMAKE_INSTALL_PREFIX="${KOKKOS_INSTALL_DIR}"
+    -D CMAKE_CXX_COMPILER=hipcc
+    -D Kokkos_ENABLE_OpenMP=ON
+    -D Kokkos_ENABLE_HIP=ON
+    -D Kokkos_ARCH_ZEN2=ON
+    -D Kokkos_ARCH_VEGA908=ON
     )
 cmake "${OPTIONS[@]}" "${KOKKOS_SOURCE_DIR:-../}"
 ```
@@ -38,7 +54,7 @@ OPTIONS=(
     -D CMAKE_INSTALL_PREFIX="${ARBORX_INSTALL_DIR}"
     -D ARBORX_ENABLE_MPI=ON
     -D CMAKE_PREFIX_PATH="${KOKKOS_INSTALL_DIR}"
-    -D CMAKE_CXX_COMPILER="${KOKKOS_INSTALL_DIR}/bin/nvcc_wrapper"
+    -D CMAKE_CXX_COMPILER="${KOKKOS_INSTALL_DIR}/bin/nvcc_wrapper" # only for CUDA-enabled Kokkos
     -D CMAKE_CXX_EXTENSIONS=OFF # required by Kokkos
     )
 cmake "${OPTIONS[@]}" "${ARBORX_DIR:-../}"
@@ -57,7 +73,7 @@ To enable ArborX examples, configure with
     -D ARBORX_ENABLE_EXAMPLES=ON
 ```
 
-To validate the ArborX build, install Boost version 1.67 or 1.68
+To validate the ArborX build, install Boost (versions 1.67, 1.68, or 1.75+)
 (`$BOOST_INSTALL_DIR`), configure with
 ```CMake
     -D CMAKE_PREFIX_PATH="$KOKKOS_INSTALL_DIR;$BOOST_INSTALL_DIR"

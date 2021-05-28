@@ -9,5 +9,6 @@
     * [[ArborX::intersects]]
   * [Access traits](ArborX%3A%3AAccessTraits)
   * [[Callbacks]]
+  * [[DBSCAN]]
 * **[[Testing]]**
 * **[Code Style](CodeStyle)**

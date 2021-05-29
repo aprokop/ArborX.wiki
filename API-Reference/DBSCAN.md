@@ -69,6 +69,7 @@ Output
 ```
 
 ## Notes
+The resulting labels are not guaranteed to be identical between the runs. If a border point is connected to core points belonging to different clusters, it may be assigned to either of them.
 
 ## References
 Ester, M., H. P. Kriegel, J. Sander, and X. Xu, “A Density-Based Algorithm for

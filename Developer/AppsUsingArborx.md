@@ -1,0 +1,29 @@
+# Applications using ArborX
+
+Note: if you don't see your application here, please let ArborX developers know.
+
+| Application     | Area                                                                       | Institution | Website                                      | Status       | Contact Name          | Contact Email          |
+| ---             | ---                                                                        | ---         | ---                                          | ---          | ---                   | ---                    |
+| Adamantine      | Software to simulate heat transfer for additive manufacturing              | ORNL        | https://github.com/adamantine-sim/adamantine | Production   | Bruno Turcksin        | turcksinbr@ornl.gov    |
+| Cabana          | Performance-portable library for particle-based simulations                | ORNL        | https://github.com/ECP-copa/Cabana           | Production   | Stuart Slattery       | slatterysr@ornl.gov    |
+| Compadre        | Compatible Particle Discretization and Remap                               | SNL         | https://github.com/sandialabs/compadre       | Evaluation   | Paul Kuberry          | pakuber@sandia.gov     |
+| DataTransferKit | Solution transfer services for multiphysics applications                   | ORNL        | https://github.com/ORNL-CEES/DataTransferKit | Production   | Damien Lebrun-Grandie | lebrungrandt@ornl.gov  |
+| deal.II         | Finite element library                                                     |             | https://github.com/dealii/dealii             | Production   | Wolfgang Bangerth     | bangerth@colostate.edu |
+| HACC/CosmoTools | Cosmological simulation code                                               | ANL         | https://cpac.hep.anl.gov/projects/hacc       | Experimental | Nick Frontiere        | nfrontiere@anl.gov     |
+| lgtrk           | Tool Kit for Lagrangian Grid Reconnection                                  | SNL         | https://github.com/sandialabs/lgrtk          | ?            | Alejandro Mota        | amota@sandia.gov       |
+| NimbleSM        | Lagrangian finite-element code for solid mechanics                         | SNL         | https://github.com/NimbleSM/NimbleSM         | Production   | Reese Jones           | rjones@sandia.gov      |
+| Picasso         | Parallel multiphysics particle-in-cell framework                           | ORNL        | https://github.com/picassodev/picasso        | Production   | Stuart Slattery       | slatterysr@ornl.gov    |
+| Plato Analyze   | Fast physics and gradients for multidisciplinary analysis and optimization | SNL         | https://github.com/platoengine/platoanalyze  | ?            | Dan Ibanez            | daibane@sandia.gov     |
+| TIOGA           | A library for overset grid assembly on parallel distributed systems        |             | https://github.com/jsitaraman/tioga          | Experimental | Jay Sitaraman         | jsitaraman@gmail.com   |
+
+Meaning of fields:
+- Application: the name of an application
+- Area: whats the application field (e.g. Molecular Dynamics, BioInformatics, CFD etc.)
+- Institution: where is it getting developed
+- Website: where to find more info on the project
+- Status: what is the current status of progress
+  - Production (i.e. runs science/engineering problems)
+  - Experimental (integration of ArborX, not used for actual runs)
+  - Evaluation (looking at using ArborX but no firm decision)
+ - Contact Name: who is the point of contact
+ - Contact Email: if someone has questions where to ask them

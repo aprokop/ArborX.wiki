@@ -1,6 +1,6 @@
 * **[[Home]]**
 * **[[Build]]**
-* **API reference**
+* **[API reference](API-Reference)**
   * [Spatial indexes](SpatialIndexes)
     * [ArborX::BVH](ArborX%3A%3ABoundingVolumeHierarchy)
     * [[ArborX::BruteForce]]

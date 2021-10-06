@@ -12,3 +12,4 @@
   * [[DBSCAN]]
 * **[[Testing]]**
 * **[Code Style](CodeStyle)**
+* [[Glossary]]

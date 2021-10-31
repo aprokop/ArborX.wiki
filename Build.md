@@ -45,6 +45,23 @@ OPTIONS=(
 cmake "${OPTIONS[@]}" "${KOKKOS_SOURCE_DIR:-../}"
 ```
 
+### Example: [NERSC Perlmutter](https://docs.nersc.gov/systems/perlmutter/)
+To build Kokkos on Perlmutter (AMD EPYC 7763 CPU with Nvidia A100 GPU) with two backends
+(OpenMP and CUDA), configure it with
+```shell
+OPTIONS=(
+    -D CMAKE_INSTALL_PREFIX="${KOKKOS_INSTALL_DIR}"
+    -D CMAKE_CXX_COMPILER="${KOKKOS_SOURCE_DIR}/bin/nvcc_wrapper"
+    -D Kokkos_ENABLE_OPENMP=ON
+    -D Kokkos_ENABLE_CUDA=ON
+        -D Kokkos_ENABLE_CUDA_LAMBDA=ON
+    -D Kokkos_ARCH_ZEN2=ON
+    -D Kokkos_ARCH_AMPERE80=ON
+    )
+cmake "${OPTIONS[@]}" "${KOKKOS_SOURCE_DIR:-../}"
+```
+*Note*: the actual architecture is Zen3, however the compiler support at the moment is spotty. The current successful build uses `gcc/9.3.0` with `cuda/11.3.0`.
+
 ## CMake
 
 Assuming that Kokkos library is installed in `$KOKKOS_INSTALL_DIR`, configure

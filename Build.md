@@ -37,7 +37,7 @@ To build Kokkos on Spock (AMD EPYC 7622 CPU with AMD MI100 GPU) with two backend
 OPTIONS=(
     -D CMAKE_INSTALL_PREFIX="${KOKKOS_INSTALL_DIR}"
     -D CMAKE_CXX_COMPILER=hipcc
-    -D Kokkos_ENABLE_OpenMP=ON
+    -D Kokkos_ENABLE_OPENMP=ON
     -D Kokkos_ENABLE_HIP=ON
     -D Kokkos_ARCH_ZEN2=ON
     -D Kokkos_ARCH_VEGA908=ON

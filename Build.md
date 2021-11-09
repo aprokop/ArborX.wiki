@@ -152,6 +152,5 @@ Note that because of the way CMake deals with dependencies, users of ArborX
 will need to make sure that Kokkos installation directory is visible to CMake.
 The easiest way to address it is to add both to the configuration options:
 ```CMake
-    -D ArborX_ROOT="${ARBORX_INSTALL_DIR}"
-    -D CMAKE_PREFIX_PATH="$KOKKOS_INSTALL_DIR"
+    -D CMAKE_PREFIX_PATH="$ARBORX_INSTALL_DIR;$KOKKOS_INSTALL_DIR"
 ```

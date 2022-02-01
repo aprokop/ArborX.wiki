@@ -2,13 +2,13 @@
 
 Build         | `CUDA-9.2-NVCC-CUDA-AWARE-MPI` | `CUDA-10.2-NVCC`   | `CUDA-10.0-Clang`  | `Clang`            | `HIP`              | `SYCL`
   ---         | ---                            | ---                | ---                | ---                | ---                | ---
-Kokkos        | 3.4.00                         | 3.5.00             | 3.4.00             | 3.4.00             | 3.4.00             | 3.4.00
+Kokkos        | 3.4.00                         | 3.5.00             | 3.4.00             | 3.4.00             | 3.4.00             | 3.5.99 ([bb34078](https://github.com/kokkos/kokkos/pull/4493/commits/bb340781ba774eb0829de03735fe25e89b1176fc))
 Serial        | :heavy_check_mark:             | :heavy_check_mark: |                    |                    | :heavy_check_mark: | :heavy_check_mark:
 OpenMP        |                                | :heavy_check_mark: |                    | :heavy_check_mark: |                    |
 POSIX Threads |                                |                    | :heavy_check_mark: |                    |                    |
 Cuda          | 9.2                            | 10.2               | 10.0               |                    |                    |
 HIP           |                                |                    |                    |                    | 4.2                |
-SYCL          |                                |                    |                    |                    |                    | 2021-03-11 (https://github.com/intel/llvm/releases/tag/sycl-nightly%2F20210311)
+SYCL          |                                |                    |                    |                    |                    | 2022-01-16 (https://github.com/intel/llvm/releases/tag/sycl-nightly%2F20220106)
 MPI           | :heavy_check_mark:             | :heavy_check_mark: |                    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 OpenMPI       | 3.1.3                          | 3.1.3              | 3.1.3              | 3.1.3              | 3.1.3              | 3.1.3
 CUDA-aware    | :heavy_check_mark:             |                    |                    |                    |                    |

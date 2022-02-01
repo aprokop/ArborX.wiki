@@ -8,7 +8,7 @@ OpenMP        |                                | :heavy_check_mark: |           
 POSIX Threads |                                |                    | :heavy_check_mark: |                    |                    |
 Cuda          | 9.2                            | 10.2               | 10.0               |                    |                    |
 HIP           |                                |                    |                    |                    | 4.2                |
-SYCL          |                                |                    |                    |                    |                    | 2022-01-16 (https://github.com/intel/llvm/releases/tag/sycl-nightly%2F20220106)
+SYCL          |                                |                    |                    |                    |                    | 2022-01-06 (https://github.com/intel/llvm/releases/tag/sycl-nightly%2F20220106)
 MPI           | :heavy_check_mark:             | :heavy_check_mark: |                    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 OpenMPI       | 3.1.3                          | 3.1.3              | 3.1.3              | 3.1.3              | 3.1.3              | 3.1.3
 CUDA-aware    | :heavy_check_mark:             |                    |                    |                    |                    |

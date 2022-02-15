@@ -70,7 +70,7 @@ ArborX as
 OPTIONS=(
     -D CMAKE_INSTALL_PREFIX="${ARBORX_INSTALL_DIR}"
     -D ARBORX_ENABLE_MPI=ON
-    -D CMAKE_PREFIX_PATH="${KOKKOS_INSTALL_DIR}"
+    -D Kokkos_ROOT="${KOKKOS_INSTALL_DIR}"
     -D CMAKE_CXX_COMPILER="${KOKKOS_INSTALL_DIR}/bin/nvcc_wrapper" # only for CUDA-enabled Kokkos
     -D CMAKE_CXX_EXTENSIONS=OFF # required by Kokkos
     )
@@ -93,7 +93,8 @@ To enable ArborX examples, configure with
 To validate the ArborX build, install Boost (versions 1.67, 1.68, or 1.75+)
 (`$BOOST_INSTALL_DIR`), configure with
 ```CMake
-    -D CMAKE_PREFIX_PATH="$KOKKOS_INSTALL_DIR;$BOOST_INSTALL_DIR"
+    -D Kokkos_ROOT="${KOKKOS_INSTALL_DIR}"
+    -D Boost_ROOT="${BOOST_INSTALL_DIR}"
     -D ARBORX_ENABLE_TESTS=ON
 ```
 and run `ctest` after completing the build.
@@ -103,7 +104,9 @@ Benchmark](https://github.com/google/benchmark) version 1.4 or later
 (`$BENCHMARK_INSTALL_DIR`), Boost version 1.67 or later (`$BOOST_INSTALL_DIR`),
 configure with
 ```CMake
-    -D CMAKE_PREFIX_PATH="$KOKKOS_INSTALL_DIR;$BOOST_INSTALL_DIR;$BENCHMARK_INSTALL_DIR"
+    -D Kokkos_ROOT="${KOKKOS_INSTALL_DIR}"
+    -D Boost_ROOT="${BOOST_INSTALL_DIR}"
+    -D benchmark_ROOT="${BENCHMARK_INSTALL_DIR}"
     -D ARBORX_ENABLE_BENCHMARKS=ON
 ```
 The individual benchmarks can then be run from `benchmarks` directory.

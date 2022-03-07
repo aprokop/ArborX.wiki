@@ -10,6 +10,7 @@
    branch.
 8. Test release branch with Spack.
 9. Create GitHub release from the release branch.
-10. Create Spack PR to include new release.
-11. After merging Spack PR, notify xSDK to update ArborX version.
-12. Celebrate!
+10. Remove the release branch.
+11. Create Spack PR to include new release.
+12. After merging Spack PR, notify xSDK to update ArborX version.
+13. Celebrate!

@@ -51,10 +51,11 @@ To build Kokkos on Arcticus (Intel Xeon Gold 6336Y CPU with Intel GPU) with two 
 ```shell
 OPTIONS=(
     -D CMAKE_INSTALL_PREFIX="${KOKKOS_INSTALL_DIR}"
+    -D CMAKE_CXX_COMPILER=icpx
+    -D Kokkos_CXX_STANDARD=17
     -D Kokkos_ENABLE_OPENMP=ON
     -D Kokkos_ENABLE_SYCL=ON
-    -D Kokkos_ARCH_???=ON
-    ???
+    -D Kokkos_ARCH_INTEL_XEHP=ON
     )
 cmake "${OPTIONS[@]}" "${KOKKOS_SOURCE_DIR:-../}"
 

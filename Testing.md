@@ -2,7 +2,7 @@
 
 Build         | `CUDA-9.2-NVCC-CUDA-AWARE-MPI` | `CUDA-10.2-NVCC`   | `CUDA-10.0-Clang`  | `Clang`            | `HIP`              | `SYCL`
   ---         | ---                            | ---                | ---                | ---                | ---                | ---
-Kokkos        | 3.4.00                         | 3.5.00             | 3.4.00             | 3.4.00             | 3.4.00             | 3.5.99 ([bb34078](https://github.com/kokkos/kokkos/pull/4493/commits/bb340781ba774eb0829de03735fe25e89b1176fc))
+Kokkos        | 3.5.00                         | 3.6.00             | 3.5.00             | 3.6.00             | 3.5.00             | 3.5.99 ([bb34078](https://github.com/kokkos/kokkos/pull/4493/commits/bb340781ba774eb0829de03735fe25e89b1176fc))
 Serial        | :heavy_check_mark:             | :heavy_check_mark: |                    |                    | :heavy_check_mark: | :heavy_check_mark:
 OpenMP        |                                | :heavy_check_mark: |                    | :heavy_check_mark: |                    |
 POSIX Threads |                                |                    | :heavy_check_mark: |                    |                    |

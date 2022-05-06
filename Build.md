@@ -45,6 +45,20 @@ OPTIONS=(
 cmake "${OPTIONS[@]}" "${KOKKOS_SOURCE_DIR:-../}"
 ```
 
+### Example: [ALCF Arcticus](https://www.jlse.anl.gov/hardware-under-development/)
+To build Kokkos on Arcticus (Intel Xeon Gold 6336Y CPU with Intel GPU) with two backends
+(OpenMP and SYCL), configure it with
+```shell
+OPTIONS=(
+    -D CMAKE_INSTALL_PREFIX="${KOKKOS_INSTALL_DIR}"
+    -D CMAKE_CXX_COMPILER=icpx
+    -D Kokkos_CXX_STANDARD=17
+    -D Kokkos_ENABLE_OPENMP=ON
+    -D Kokkos_ENABLE_SYCL=ON
+    -D Kokkos_ARCH_INTEL_XEHP=ON
+    )
+cmake "${OPTIONS[@]}" "${KOKKOS_SOURCE_DIR:-../}"
+
 ### Example: [NERSC Perlmutter](https://docs.nersc.gov/systems/perlmutter/)
 To build Kokkos on Perlmutter (AMD EPYC 7763 CPU with Nvidia A100 GPU) with two backends
 (OpenMP and CUDA), configure it with

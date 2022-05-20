@@ -40,7 +40,7 @@ primitives for each predicate, and invokes callback on those results.
 Conceptually equivalent to
 ```C++
 for (auto predicate : predicates)
-  for (auto primitive : k_nearest_ primitives_of_predicate)
+  for (auto primitive : k_nearest_primitives_of_predicate)
     callback(predicate, primitive);
 ```
 

@@ -2,7 +2,7 @@
 
 The following code style was adopted in ArborX:
 
-- Code format from `.clang-format` (with clang-7)
+- Code format from `.clang-format` (with clang-14)
 - East const: `int const* ptr;`
 - constexpr West: `constexpr float zero = 0.f;`
 - Camel case template parameters: `TemplateType`

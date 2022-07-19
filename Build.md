@@ -58,6 +58,7 @@ OPTIONS=(
     -D Kokkos_ARCH_INTEL_XEHP=ON
     )
 cmake "${OPTIONS[@]}" "${KOKKOS_SOURCE_DIR:-../}"
+```
 
 ### Example: [NERSC Perlmutter](https://docs.nersc.gov/systems/perlmutter/)
 To build Kokkos on Perlmutter (AMD EPYC 7763 CPU with Nvidia A100 GPU) with two backends

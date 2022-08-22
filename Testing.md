@@ -1,8 +1,8 @@
 <img src="https://www.jenkins.io/images/logos/stay-safe/stay-safe.png" width="100">
 
-Build         | `CUDA-11.0.3-NVCC-CUDA-AWARE-MPI` | `CUDA-11.1.1-NVCC`   | `CUDA-11.0.3-Clang`  | `Clang`            | `HIP-5.0`          | `SYCL`
+Build         | `CUDA-11.5.2-NVCC-CUDA-AWARE-MPI` | `CUDA-11.5.2-NVCC`   | `CUDA-11.0.3-Clang`  | `Clang`            | `HIP-5.0`          | `SYCL`
   ---         | ---                               | ---                  | ---                  | ---                | ---                | ---
-Kokkos        | 3.5.00                            | 3.5.00               | 3.6.00               | 3.5.00             | 3.5.00             | 3.5.99 ([bb34078](https://github.com/kokkos/kokkos/pull/4493/commits/bb340781ba774eb0829de03735fe25e89b1176fc))
+Kokkos        | 3.5.00                            | 3.5.00               | 3.6.00               | 3.5.00             | 3.5.00             | 3.7.00
 Serial        | :heavy_check_mark:                | :heavy_check_mark:   |                      |                    | :heavy_check_mark: | :heavy_check_mark:
 OpenMP        |                                   | :heavy_check_mark:   |                      | :heavy_check_mark: |                    |
 Threads       |                                   |                      | :heavy_check_mark:   |                    |                    |

@@ -4,6 +4,7 @@
   * [Spatial indexes](SpatialIndexes)
     * [ArborX::BVH](ArborX%3A%3ABoundingVolumeHierarchy)
     * [[ArborX::BruteForce]]
+    * [[ArborX::DistributedTree]]
   * [[Predicates]]
     * [[ArborX::nearest]]
     * [[ArborX::intersects]]

@@ -16,12 +16,15 @@ Current version of ArborX implements two local and one distributed spatial index
 > [ArborX::BruteForce (v2)](v1/ArborX%3A%3ABruteForce)
 > Also, see [API2 Migration Guide](MigrationGuide)
 
+[[ArborX::DistributedTree]]
+
 ## Complexity
 
 | Data structure | Construction | Query |
 | -- | -- | -- |
 | [BoundingVolumeHierarchy](ArborX%3A%3ABoundingVolumeHierarchy) | *O(N log N)* | *O(M log N)* |
 | [BruteForce](ArborX%3A%3ABruteForce) | *O(N)* | *O(M N)* |
+| [DistributedTree](ArborX%3A%3ADistributedTree) | *O(N log N)* | *O(M log N)* |
 
 ## Current support
 
@@ -29,3 +32,4 @@ Current version of ArborX implements two local and one distributed spatial index
 | -- | -- | -- |
 | [BoundingVolumeHierarchy](ArborX%3A%3ABoundingVolumeHierarchy) | :heavy_check_mark: | :heavy_check_mark: |
 | [BruteForce](ArborX%3A%3ABruteForce) | :heavy_check_mark: | :x: |
+| [DistributedTree](ArborX%3A%3ADistributedTree) | :heavy_check_mark: | :heavy_check_mark: |

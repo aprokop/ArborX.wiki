@@ -2,7 +2,7 @@
 
 Build         | `CUDA-11.5.2-NVCC-CUDA-AWARE-MPI` | `CUDA-11.5.2-NVCC`   | `CUDA-11.0.3-Clang`  | `Clang`            | `HIP-5.0`          | `SYCL`
   ---         | ---                               | ---                  | ---                  | ---                | ---                | ---
-Kokkos        | 3.6.00                            | 3.6.00               | 3.7.00               | 3.6.00             | 3.5.00             | 3.7.00
+Kokkos        | 3.6.00                            | 3.6.00               | 3.7.00               | 3.6.00             | 3.6.00             | 3.7.00
 Serial        | :heavy_check_mark:                | :heavy_check_mark:   |                      |                    | :heavy_check_mark: | :heavy_check_mark:
 OpenMP        |                                   | :heavy_check_mark:   |                      | :heavy_check_mark: |                    |
 Threads       |                                   |                      | :heavy_check_mark:   |                    |                    |

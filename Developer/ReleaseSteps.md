@@ -2,7 +2,7 @@
 
 1. Make sure `master` passes all tests.
 2. Make sure all files have correct copyright headers (including correct years).
-3. Update CHANGES file.
+3. Update CHANGELOG file.
 4. Create release branch `arborx-a.b`.
 5. Update `ARBORX_VERSION_STRING` in the `master` branch.
 6. Update `ARBORX_VERSION_STRING` in the release branch.

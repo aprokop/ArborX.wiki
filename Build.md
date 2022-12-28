@@ -115,7 +115,7 @@ To validate the ArborX build, install Boost (versions 1.67, 1.68, or 1.75+)
 and run `ctest` after completing the build.
 
 To enable ArborX benchmarks, install [Google
-Benchmark](https://github.com/google/benchmark) version 1.4 or later
+Benchmark](https://github.com/google/benchmark) version 1.5.4 or later
 (`$BENCHMARK_INSTALL_DIR`), Boost version 1.67 or later (`$BOOST_INSTALL_DIR`),
 configure with
 ```CMake

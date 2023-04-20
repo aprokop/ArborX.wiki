@@ -141,12 +141,14 @@ spack install arborx
 ```
 Spack allows options and compilers to be turned on in the install command:
 ```shell
-spack install arborx@1.0 %gcc@8.1.0 ~mpi+cuda
+spack install arborx@1.0 %gcc@8.1.0 ~mpi+cuda cuda_arch=70
 ```
 This example illustrates the most common parameters:
 - Variants are specified with `~` or `+` (e.g. `+cuda`) and enable or disable certain options
 - Version (`@version`) immediately follows `arborx` and can specify a specific ArborX version
 - Compiler (`%compiler`) can be set if an exact compiler is desired; otherwise, a default compiler is chosen
+
+Note: building with CUDA (`+cuda`) requires `cuda_arch` speicification. Building with ROCm (`+rocm`) requires `amdgpu_target` specification.
 
 For a complete list of available ArborX options, run:
 ```shell

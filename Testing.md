@@ -15,6 +15,7 @@ Build                                 | CXX compiler   | Compiler ID        | CM
 Build                                 | CXX compiler   | Compiler ID  | CMake  | Kokkos                    | MPI                        | TPLs                                  | Other
 ---                                   | ---            | ---          | ---    | ---                       | ---                        | ---                                   | ---
 **`CUDA-11.7.1`**                     | `nvcc_wrapper` | GNU 11.3.0   | 3.22.1 | develop Serial+CUDA       | :heavy_multiplication_x:   | Boost 1.74.0, Google benchmark v1.6.1
+**`CUDA-12.2.0-MPI`**                 | `nvcc_wrapper` | GNU 11.3.0   | 3.22.1 | develop Serial+CUDA       | OpenMPI 4.1.2              | Boost 1.74.0, Google benchmark v1.6.1
 **`ROCm-5.4`**                        | `hipcc`        | Clang 15.0.0 | 3.22.1 | develop Serial+HIP        | :heavy_multiplication_x:   | Boost 1.74.0, Google benchmark v1.6.1
 
 ### Known issues

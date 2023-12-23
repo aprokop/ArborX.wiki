@@ -9,7 +9,7 @@ Build                                 | CXX compiler   | Compiler ID        | CM
 **`Clang`**                           | `clang++`      | Clang 14.0.0       | 3.16.9 | 4.2.00 OpenMP             | OpenMPI 4.1.3              | Boost 1.75.0, Google benchmark v1.6.1 | Clang-Tidy
 **`GCC-12.2`**                        | `g++`          | GNU 12.2.0         | 3.16.9 | 4.2.00 OpenMP             | OpenMPI 4.1.3              | Boost 1.75.0, Google benchmark v1.6.1
 **`HIP-5.3.3`**                       | `hipcc`        | Clang 14.0.0       | 3.22.4 | 4.2.00 OpenMP+HIP         | OpenMPI 4.0.3              | Boost 1.79.0, Google benchmark v1.6.1 | C++20
-**`SYCL`**                            | `clang++`      | IntelLLVM 2023.0.0 | 3.19.0 | 4.1.00 Serial+SYCL        | OpenMPI 3.1.3              | Boost 1.72.0, Google benchmark v1.5.4 |
+**`SYCL`**                            | `clang++`      | IntelLLVM 2023.0.0 | 3.19.0 | 4.2.00 Serial+SYCL        | OpenMPI 3.1.3              | Boost 1.72.0, Google benchmark v1.5.4 |
 
 ### Nightly
 Build                                 | CXX compiler   | Compiler ID  | CMake  | Kokkos                    | MPI                        | TPLs                                  | Other

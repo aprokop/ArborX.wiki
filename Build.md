@@ -2,7 +2,7 @@
 
 Dependency | Version | Required           | Runtime
 ---        | ---     | ---                | ---
-[Kokkos](https://github.com/kokkos/kokkos)     | 4.0.00  | :heavy_check_mark: | :heavy_check_mark:
+[Kokkos](https://github.com/kokkos/kokkos)     | 4.1.00  | :heavy_check_mark: | :heavy_check_mark:
 MPI        | 2       |                    | :heavy_check_mark:
 CMake      | 3.16    | :heavy_check_mark: |
 

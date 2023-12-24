@@ -6,7 +6,7 @@ Current version of ArborX implements two spatial indexes.
 
 [ArborX::BoundingVolumeHierarchy](ArborX%3A%3ABoundingVolumeHierarchy)
 
-[[ArborX::BruteForce]]
+[ArborX::BruteForce](ArborX%3A%3ABruteForce)
 
 ## Complexity
 

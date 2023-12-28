@@ -1,6 +1,7 @@
 # Applications using ArborX
 
-Note: if you don't see your application here, please let ArborX developers know.
+> [!Note]
+> If you don't see your application here, please let ArborX developers know.
 
 | Application      | Area                                                                       | Institution | Website                                         | Status       | Contact Name          | Contact Email          | Usage documentation |
 | ---              | ---                                                                        | ---         | ---                                             | ---          | ---                   | ---                    | --- |

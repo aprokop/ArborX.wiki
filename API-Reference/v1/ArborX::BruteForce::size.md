@@ -13,4 +13,4 @@ The number of elements in the data structure.
 Constant.
 ## See also
 [`empty`](ArborX%3A%3ABruteForce%3A%3Aempty)
-: checks whether the data structure is empty.  
+: checks whether the data structure is empty.

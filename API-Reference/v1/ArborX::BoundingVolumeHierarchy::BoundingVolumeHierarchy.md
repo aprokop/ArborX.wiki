@@ -7,11 +7,11 @@ BVH() noexcept; // (1)
 template <typename ExecutionSpace, typename Primitives>
 BVH(ExecutionSpace const& space, Primitives const& primitives); // (2)
 ```
-1) Default constructor.  Constructs an empty tree.  
+1) Default constructor.  Constructs an empty tree.
 2) Constructs a bounding volume hierarchy from the given data source.
 ## Parameters
 `space`
-: the execution space.  
+: the execution space.
 `primitives`
 : geometrical objects one wishes to index.
 #### Type requirements
@@ -65,6 +65,6 @@ Output
 ```
 ## See also
 [`query`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Aquery)
-: search for all primitives that meet some predicates.  
+: search for all primitives that meet some predicates.
 [`bounds`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Abounds)
 : returns the bounding volume that contains all leaves.

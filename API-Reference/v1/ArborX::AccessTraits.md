@@ -24,7 +24,7 @@ Empty class types used to indicate the data category.
 
 ## Template parameters
 `T`
-: User data type.  
+: User data type.
 `Tag`
 : Tag to distinguish between primitives and predicates.
 
@@ -152,7 +152,7 @@ If `std::is_same<Tag,PredicatesTag>::value` is `true`, the return value type mus
 `get()` needs to be marked with the `KOKKOS_FUNCTION` or `KOKKOS_INLINE_FUNCTION` macro because it is called from the device.
 ## Parameters
 `data`
-: data argument passed to the `ArborX::BVH<MemorySpace>::BVH` constructor or `ArborX::BVH<MemorySpace>::query()`  
+: data argument passed to the `ArborX::BVH<MemorySpace>::BVH` constructor or `ArborX::BVH<MemorySpace>::query()`
 `pos`
 : position of the primitive from which to return the centroid or the smallest bounding volume
 ## Returns

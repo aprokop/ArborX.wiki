@@ -12,13 +12,13 @@ The free function `ArborX::dbscan` performs DBSCAN (Density-Based Spatial Cluste
 
 ## Parameters
 `space`
-: the execution space.  
+: the execution space.
 `primitives`
-: geometrical objects one wishes to index. The return value of `ArborX::AccessTraits<Primitives, ArborX::PrimitivesTag>::get()` must decay to `ArborX::Point`.  
+: geometrical objects one wishes to index. The return value of `ArborX::AccessTraits<Primitives, ArborX::PrimitivesTag>::get()` must decay to `ArborX::Point`.
 `eps`
-: The `eps` parameter in the DBSCAN algorithm, corresponding to the maximum distance between two objects to be considered in the neighborhood of each other.  
+: The `eps` parameter in the DBSCAN algorithm, corresponding to the maximum distance between two objects to be considered in the neighborhood of each other.
 `core_min_size`
-: The `minPts` parameter in the DBSCAN algorithm, corresponding to the number of objects in the neighborhood for a point to be considered a core point.  
+: The `minPts` parameter in the DBSCAN algorithm, corresponding to the number of objects in the neighborhood for a point to be considered a core point.
 
 ## Returns
 Cluster labels for each point in the dataset. Noise points are given the label -1.

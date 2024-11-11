@@ -5,6 +5,7 @@
 
 | Application      | Area                                                                       | Institution | Website                                         | Status       | Contact Name          | Contact Email          | Usage documentation |
 | ---              | ---                                                                        | ---         | ---                                             | ---          | ---                   | ---                    | --- |
+| 4C               | Multi-physics simulation framework                                         | TU Munich   | https://github.com/4C-multiphysics/4C           | Experimental | Matthias Mayr         | matthias.mayr@unibw.de | | 
 | Adamantine       | Software to simulate heat transfer for additive manufacturing              | ORNL        | https://github.com/adamantine-sim/adamantine    | Production   | Bruno Turcksin        | turcksinbr@ornl.gov    | |
 | ALEGRA           | Physics modeling for material response to large deformations and shocks    | SNL         | https://www.sandia.gov/alegra/                  | Experimental | Tim Fuller            | tjfulle@sandia.gov     | |
 | Cabana           | Performance-portable library for particle-based simulations                | ORNL        | https://github.com/ECP-copa/Cabana              | Production   | Stuart Slattery       | slatterysr@ornl.gov    | [paper](https://doi.org/10.1177/10943420211022829) |

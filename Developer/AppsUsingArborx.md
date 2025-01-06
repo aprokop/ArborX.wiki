@@ -5,10 +5,10 @@
 
 | Application      | Area                                                                       | Institution | Website                                         | Status       | Contact Name          | Contact Email          | Usage documentation |
 | ---              | ---                                                                        | ---         | ---                                             | ---          | ---                   | ---                    | --- |
-| 4C               | Multi-physics simulation framework                                         | TU Munich   | https://github.com/4C-multiphysics/4C           | Experimental | Matthias Mayr         | matthias.mayr@unibw.de | | 
+| 4C               | Multi-physics simulation framework                                         | Technical University of Munich | https://github.com/4C-multiphysics/4C | Experimental | Matthias Mayr | matthias.mayr@unibw.de | | 
 | Adamantine       | Software to simulate heat transfer for additive manufacturing              | ORNL        | https://github.com/adamantine-sim/adamantine    | Production   | Bruno Turcksin        | turcksinbr@ornl.gov    | |
 | ALEGRA           | Physics modeling for material response to large deformations and shocks    | SNL         | https://www.sandia.gov/alegra/                  | Experimental | Tim Fuller            | tjfulle@sandia.gov     | |
-| Cabana           | Performance-portable library for particle-based simulations                | ORNL        | https://github.com/ECP-copa/Cabana              | Production   | Stuart Slattery       | slatterysr@ornl.gov    | [paper](https://doi.org/10.1177/10943420211022829) |
+| Cabana           | Performance-portable library for particle-based simulations                | ORNL        | https://github.com/ECP-copa/Cabana              | Production   | Sam Reeve             | reevest@ornl.gov       | [paper](https://doi.org/10.1177/10943420211022829) |
 | Compadre         | Compatible Particle Discretization and Remap                               | SNL         | https://github.com/sandialabs/compadre          | Experimental | Paul Kuberry          | pakuber@sandia.gov     | |
 | cpp_ParticleCode | Particle Tracking to simulate diffusion/advection of aerosol plumes        | SNL         | https://github.com/mschmidt271/cpp_particleCode | Experimental | Michael Schmidt       | mjschm@sandia.gov      | |
 | DataTransferKit  | Solution transfer services for multiphysics applications                   | ORNL        | https://github.com/ORNL-CEES/DataTransferKit    | Production   | Damien Lebrun-Grandie | lebrungrandt@ornl.gov  | |
@@ -18,9 +18,10 @@
 | meshpy           | General purpose 3D beam finite element input generator                     | University of the Bundeswehr Munich | https://github.com/imcs-compsim/meshpy | Experimental | Mathias Mayr | matthias.mayr@unibw.de | |
 | MORIS            | Multi-physics Optimization Research and Innovation System                  | UC Boulder  | https://github.com/kkmaute/moris                | Experimental | Kurt Maute            | maute@colorado.edu     | 
 | NimbleSM         | Lagrangian finite-element code for solid mechanics                         | SNL         | https://github.com/NimbleSM/NimbleSM            | Production   | Reese Jones           | rjones@sandia.gov      | |
-| Picasso          | Parallel multiphysics particle-in-cell framework                           | ORNL        | https://github.com/picassodev/picasso           | Production   | Stuart Slattery       | slatterysr@ornl.gov    | |
-| PicassoMPM       | Additive manufacturing material point method (MPM)                         | ORNL        | (not publicly available)                        | Production   | Stuart Slattery       | slatterysr@ornl.gov    | |
-| Plato Analyze    | Fast physics and gradients for multidisciplinary analysis and optimization | SNL         | https://github.com/platoengine/platoanalyze     | ?            | Dan Ibanez            | daibane@sandia.gov     | |
+| Picasso          | Parallel multiphysics particle-in-cell framework                           | ORNL        | https://github.com/picassodev/picasso           | Production   | Sam Reeve             | reevest@ornl.gov       | |
+| PicassoMPM       | Additive manufacturing material point method (MPM)                         | ORNL        | (not publicly available)                        | Production   | Sam Reeve             | reevest@ornl.gov       | |
+| Plato Analyze    | Fast physics and gradients for multidisciplinary analysis and optimization | SNL         | https://github.com/sandialabs/platoanalyze      | Experimental |                       |                        | |
+| Plato Engine     | Optimization-based design                                                  | SNL         | https://github.com/sandialabs/platoengine       | Experimental | 
 | STK mesh         | Parallel unstructured mesh                                                 | SNL         | https://trilinos.github.io/stk.html             | Experimental | Alan Williams         | william@sandia.gov     | |
 | TIOGA            | A library for overset grid assembly on parallel distributed systems        |             | https://github.com/jsitaraman/tioga             | Experimental | Jay Sitaraman         | jsitaraman@gmail.com   | |
 

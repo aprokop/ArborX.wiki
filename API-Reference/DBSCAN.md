@@ -4,7 +4,7 @@
 Defined in header [`<ArborX_DBSCAN.hpp>`](https://github.com/arborx/ArborX/blob/master/src/ArborX_DBSCAN.hpp)
 ```C++
 template <typename ExecutionSpace, typename Primitives>
-Kokkos::View<int *, typename ArborX::AccessTraits<Primitives, ArborX::PrimitivesTag>::memory_space>
+Kokkos::View<int *, typename ArborX::AccessTraits<Primitives>::memory_space>
 dbscan(ExecutionSpace const &space, Primitives const &primitives, float eps, int core_min_size);
 ```
 
@@ -14,7 +14,7 @@ The free function `ArborX::dbscan` performs DBSCAN (Density-Based Spatial Cluste
 `space`
 : the execution space.
 `primitives`
-: geometrical objects one wishes to index. The return value of `ArborX::AccessTraits<Primitives, ArborX::PrimitivesTag>::get()` must decay to `ArborX::Point`.
+: geometrical objects one wishes to index. The return value of `ArborX::AccessTraits<Primitives>::get()` must decay to `ArborX::Point`.
 `eps`
 : The `eps` parameter in the DBSCAN algorithm, corresponding to the maximum distance between two objects to be considered in the neighborhood of each other.
 `core_min_size`

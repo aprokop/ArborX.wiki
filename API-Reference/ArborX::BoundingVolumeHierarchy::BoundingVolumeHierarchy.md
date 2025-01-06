@@ -21,13 +21,13 @@ BVH(ExecutionSpace const& space, Values const& values, IndexableGetter const& in
 
 #### Type requirements
 * `MemorySpace` must be accessible from `ExecutionSpace` (i.e., `Kokkos::SpaceAccessibility<ExecutionSpace, MemorySpace>::accessible` must be `true`).
-* A specialization of [`ArborX::AccessTraits`](ArborX%3A%3ARangeAdaptor) must match `Values` as the template argument.
-* The return type of `ArborX::AccessTraits<Values, ArborX::PrimitivesTag>::get()` must decay to `Value`.
+* A specialization of [`ArborX::AccessTraits`](ArborX%3A%3AAccessTraits) must match `Values` as the template argument.
+* The return type of `ArborX::AccessTraits<Values>::get()` must decay to `Value`.
   ArborX provides specializations for Kokkos views but a user may specialize it for their types.
 * `IndexableGetter` must provide an `operator()` taking in a type that decays to `Value` and returning an indexable (geometric object).
 
 ## Complexity
-*O(N log N)*, where *N* is the number of primitives passed to the constructor (`ArborX::AccessTraits<Values, ArborX::PrimitivesTag>::size(values)`).
+*O(N log N)*, where *N* is the number of primitives passed to the constructor (`ArborX::AccessTraits<Values>::size(values)`).
 ## Exceptions
 Memory allocation with Kokkos may throw.
 ## Notes

@@ -16,12 +16,12 @@ BruteForce(ExecutionSpace const& space, Primitives const& primitives); // (2)
 : geometrical objects one wishes to index.
 #### Type requirements
 * `MemorySpace` must be accessible from `ExecutionSpace`. (`Kokkos::SpaceAccessibility<ExecutionSpace, MemorySpace>::accessible` must be `true`.)
-* A specialization of [`ArborX::AccessTraits`](ArborX%3A%3AAccessTraits) must match `Primitives` as the first template argument and `ArborX::PrimitivesTag` as second argument.
-* The return type of `ArborX::AccessTraits<Primitives,ArborX::PrimitivesTag>::get()` must decay either to `ArborX::Point` or `ArborX::Box`.
+* A specialization of [`ArborX::AccessTraits`](ArborX%3A%3AAccessTraits) must match `Primitives` as the first template argument.
+* The return type of `ArborX::AccessTraits<Primitives>::get()` must decay either to `ArborX::Point` or `ArborX::Box`.
 ArborX provides specializations for Kokkos views but a user may specialize it for their types.
 
 ## Complexity
-*O(N)*, where *N* is the number of primitives passed to the constructor (`ArborX::AccessTraits<Primitives,ArborX::PrimitivesTag>::size(primitives)`).
+*O(N)*, where *N* is the number of primitives passed to the constructor (`ArborX::AccessTraits<Primitives>::size(primitives)`).
 ## Exceptions
 Memory allocation with Kokkos may throw.
 ## Notes

@@ -15,12 +15,11 @@ ArborX requires Kokkos CMake build to have `Kokkos_ENABLE_CUDA_LAMBDA=ON` if
 
 ### Example: [OLCF Frontier](https://docs.olcf.ornl.gov/systems/frontier_user_guide.html)
 To build Kokkos on Frontier (AMD EPYC 3rd gen CPU and AMD 250X) with three backends
-(Serial, OpenMP and CUDA), configure it with
+(Serial, OpenMP and HIP), configure it with
 ```CMake
 OPTIONS=(
     -D CMAKE_INSTALL_PREFIX="${KOKKOS_INSTALL_DIR}"
     -D CMAKE_CXX_COMPILER=hipcc
-    -D CMAKE_CXX_EXTENSIONS=OFF
     -D Kokkos_ENABLE_SERIAL=ON
     -D Kokkos_ENABLE_OPENMP=ON
     -D Kokkos_ENABLE_HIP=ON
@@ -38,7 +37,6 @@ To build Kokkos on Aurora (Intel Xeon Saphire Rapids with Intel Pointe Vecchio) 
 OPTIONS=(
     -D CMAKE_INSTALL_PREFIX="${KOKKOS_INSTALL_DIR}"
     -D CMAKE_CXX_COMPILER=icpx
-    -D CMAKE_CXX_EXTENSIONS=OFF
     -D CMAKE_CXX_FLAGS="-ffp-model=precise -fsycl-device-code-split=per_kernel"
     -D CMAKE_EXE_LINKER_FLAGS="-ffp-model=precise"
     -D Kokkos_ENABLE_OPENMP=ON
@@ -54,6 +52,7 @@ To build Kokkos on Perlmutter (AMD EPYC 7763 CPU with Nvidia A100 GPU) with two 
 ```CMake
 OPTIONS=(
     -D CMAKE_INSTALL_PREFIX="${KOKKOS_INSTALL_DIR}"
+    -D CMAKE_CXX_EXTENSIONS=OFF
     -D CMAKE_CXX_COMPILER="${KOKKOS_SOURCE_DIR}/bin/nvcc_wrapper"
     -D Kokkos_ENABLE_OPENMP=ON
     -D Kokkos_ENABLE_CUDA=ON

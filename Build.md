@@ -13,49 +13,37 @@ The build instructions for the Kokkos library can be found
 ArborX requires Kokkos CMake build to have `Kokkos_ENABLE_CUDA_LAMBDA=ON` if
 `Kokkos_ENABLE_CUDA=ON`.
 
-### Example: [OLCF Summit](https://docs.olcf.ornl.gov/systems/summit_user_guide.html)
-To build Kokkos on Summit (POWER9 CPU and Nvidia V100 GPU) with three backends
+### Example: [OLCF Frontier](https://docs.olcf.ornl.gov/systems/frontier_user_guide.html)
+To build Kokkos on Frontier (AMD EPYC 3rd gen CPU and AMD 250X) with three backends
 (Serial, OpenMP and CUDA), configure it with
-```shell
-OPTIONS=(
-    -D CMAKE_INSTALL_PREFIX="${KOKKOS_INSTALL_DIR}"
-    -D CMAKE_CXX_COMPILER="${KOKKOS_SOURCE_DIR}/bin/nvcc_wrapper"
-    -D Kokkos_ENABLE_SERIAL=ON
-    -D Kokkos_ENABLE_OPENMP=ON
-    -D Kokkos_ENABLE_CUDA=ON
-        -D Kokkos_ENABLE_CUDA_LAMBDA=ON
-    -D Kokkos_ARCH_POWER9=ON
-    -D Kokkos_ARCH_VOLTA70=ON
-    )
-cmake "${OPTIONS[@]}" "${KOKKOS_SOURCE_DIR:-../}"
-```
-
-### Example: [OLCF Spock](https://docs.olcf.ornl.gov/systems/spock_quick_start_guide.html)
-To build Kokkos on Spock (AMD EPYC 7622 CPU with AMD MI100 GPU) with two backends
-(OpenMP and HIP), configure it with
-```shell
+```CMake
 OPTIONS=(
     -D CMAKE_INSTALL_PREFIX="${KOKKOS_INSTALL_DIR}"
     -D CMAKE_CXX_COMPILER=hipcc
+    -D CMAKE_CXX_EXTENSIONS=OFF
+    -D Kokkos_ENABLE_SERIAL=ON
     -D Kokkos_ENABLE_OPENMP=ON
     -D Kokkos_ENABLE_HIP=ON
+        -D Kokkos_ENABLE_HIP_MULTIPLE_KERNEL_INSTANTIATIONS=ON
     -D Kokkos_ARCH_ZEN2=ON
-    -D Kokkos_ARCH_VEGA908=ON
+    -D Kokkos_ARCH_VEGA90A=ON
     )
 cmake "${OPTIONS[@]}" "${KOKKOS_SOURCE_DIR:-../}"
 ```
 
-### Example: [ALCF Arcticus](https://www.jlse.anl.gov/hardware-under-development/)
-To build Kokkos on Arcticus (Intel Xeon Gold 6336Y CPU with Intel GPU) with two backends
+### Example: [ALCF Aurora](https://docs.alcf.anl.gov/aurora/)
+To build Kokkos on Aurora (Intel Xeon Saphire Rapids with Intel Pointe Vecchio) with two backends
 (OpenMP and SYCL), configure it with
-```shell
+```CMake
 OPTIONS=(
     -D CMAKE_INSTALL_PREFIX="${KOKKOS_INSTALL_DIR}"
     -D CMAKE_CXX_COMPILER=icpx
-    -D Kokkos_CXX_STANDARD=17
+    -D CMAKE_CXX_EXTENSIONS=OFF
+    -D CMAKE_CXX_FLAGS="-ffp-model=precise -fsycl-device-code-split=per_kernel"
+    -D CMAKE_EXE_LINKER_FLAGS="-ffp-model=precise"
     -D Kokkos_ENABLE_OPENMP=ON
     -D Kokkos_ENABLE_SYCL=ON
-    -D Kokkos_ARCH_INTEL_XEHP=ON
+    -D Kokkos_ARCH_INTEL_PVC=ON
     )
 cmake "${OPTIONS[@]}" "${KOKKOS_SOURCE_DIR:-../}"
 ```
@@ -63,7 +51,7 @@ cmake "${OPTIONS[@]}" "${KOKKOS_SOURCE_DIR:-../}"
 ### Example: [NERSC Perlmutter](https://docs.nersc.gov/systems/perlmutter/)
 To build Kokkos on Perlmutter (AMD EPYC 7763 CPU with Nvidia A100 GPU) with two backends
 (OpenMP and CUDA), configure it with
-```shell
+```CMake
 OPTIONS=(
     -D CMAKE_INSTALL_PREFIX="${KOKKOS_INSTALL_DIR}"
     -D CMAKE_CXX_COMPILER="${KOKKOS_SOURCE_DIR}/bin/nvcc_wrapper"
@@ -87,18 +75,25 @@ OPTIONS=(
     -D ARBORX_ENABLE_MPI=ON
     -D Kokkos_ROOT="${KOKKOS_INSTALL_DIR}"
     -D CMAKE_CXX_COMPILER="${KOKKOS_INSTALL_DIR}/bin/nvcc_wrapper" # only for CUDA-enabled Kokkos
+    -D CMAKE_CXX_COMPILER=hipcc # for HIP-enabled Kokkos
+    -D CMAKE_CXX_COMIPLER=icpx  # for SYCL-enabled Kokkos
     -D CMAKE_CXX_EXTENSIONS=OFF # required by Kokkos
     )
 cmake "${OPTIONS[@]}" "${ARBORX_DIR:-../}"
 ```
 then run `make install`. ArborX will then be installed in
-`$ARBORX_INSTALL_DIR`. If Kokkos was built without CUDA support, remove the
-`CMAKE_CXX_COMPILER` configuration option.
+`$ARBORX_INSTALL_DIR`.
 
 To disable MPI, configure with
 ```CMake
     -D ARBORX_ENABLE_MPI=OFF
 ```
+For GPU-aware MPI, configure with
+```CMake
+    -D ARBORX_ENABLE_GPU_AWARE_MPI=ON
+```
+> [!Note]
+> On Frontier, this requires additionally loading `craype-accel-amd-gfx90a` and adding `MPICH_GPU_SUPPORT_ENABLED=1` environment variable
 
 To enable ArborX examples, configure with
 ```CMake
@@ -125,6 +120,8 @@ configure with
     -D ARBORX_ENABLE_BENCHMARKS=ON
 ```
 The individual benchmarks can then be run from `benchmarks` directory.
+> [!Note]
+> If benchmark is not not found, but `ARBORX_ENABLE_BENCHMARKS=ON`, it will be downloaded and built automatically.
 
 ArborX also supports building against Kokkos built as part of
 [Trilinos](https://github.com/trilinos/Trilinos). This requires Trilinos hash
@@ -148,7 +145,8 @@ This example illustrates the most common parameters:
 - Version (`@version`) immediately follows `arborx` and can specify a specific ArborX version
 - Compiler (`%compiler`) can be set if an exact compiler is desired; otherwise, a default compiler is chosen
 
-Note: building with CUDA (`+cuda`) requires `cuda_arch` speicification. Building with ROCm (`+rocm`) requires `amdgpu_target` specification.
+> [!Note]
+> Building with CUDA (`+cuda`) requires `cuda_arch` speicification. Building with ROCm (`+rocm`) requires `amdgpu_target` specification.
 
 For a complete list of available ArborX options, run:
 ```shell

@@ -1,9 +1,9 @@
 [`ArborX`](Home) / [Spatial indexes](SpatialIndexes)
 
 # `ArborX::DistributedTree`
-Defined in header [`<ArborX_DistributedTree.hpp>`](https://github.com/arborx/ArborX/blob/master/src/ArborX_DistributedTree.hpp)
+Defined in header [`<ArborX_DistributedTree.hpp>`](https://github.com/arborx/ArborX/blob/master/src/distributed/ArborX_DistributedTree.hpp)
 ```C++
-template <typename MemorySpace>
+template <typename MemorySpace, typename Value, typename IndexableGetter, typename BoundingVolume>
 class DistributedTree;
 ```
 
@@ -11,14 +11,25 @@ The class template `ArborX::DistributedTree` is a tree data structure that can b
 
 ## Template parameter
 `MemorySpace`
-: A valid Kokkos memory space.
+: valid Kokkos memory space
+
+`Value`
+: type of objects stored in the container
+
+`IndexableGetter`
+: function extracting `Indexable` from `Value`
+
+`BoundingVolume`
+: bounding volume used for internal nodes
 
 ## Member types
 Member type | Definition
 --- | ---
 `memory_space` | `MemorySpace`
 `size_type` | `typename BVH<MemorySpace>::size_type`
+`value_type` | `Value`
 `bounding_volume_type` | `typename BVH<MemorySpace>::bounding_volume_type`
+`indexable_getter_type` | `IndexableGetter`
 
 ## Member functions
 | | |

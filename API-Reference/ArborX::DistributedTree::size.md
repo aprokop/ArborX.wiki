@@ -1,18 +1,18 @@
 [`ArborX`](Home) / [Spatial indexes](SpatialIndexes) / [`ArborX::DistributedTree`](ArborX%3A%3ADistributedTree)
 
-# `ArborX::DistributedTree<MemorySpace>::size()`
+# `ArborX::DistributedTree<MemorySpace, Value, IndexableGetter, BoundingVolume>::size()`
 ```C++
 KOKKOS_FUNCTION size_type size() const noexcept;
 ```
-Returns the number of leaves in the tree globally.
+Returns the global number of leaves in the tree.
 ## Parameters
 (none)
 ## Return value
-The number of leaves in the tree globally.
+The global number of leaves in the tree.
 ## Complexity
 Constant.
 ## See also
 [`empty`](ArborX%3A%3ADistributedTree%3A%3Aempty)
-: checks whether the tree is empty.  
+: checks whether the tree is empty.
 [`bounds`](ArborX%3A%3ADistributedTree%3A%3Abounds)
-: returns the bounding volume that contains all leaves.
+: returns a bounding volume that contains all leaves.

@@ -1,10 +1,10 @@
 [`ArborX`](Home) / [Spatial indexes](SpatialIndexes) / [`ArborX::DistributedTree`](ArborX%3A%3ADistributedTree)
 
-# `ArborX::DistributedTree<MemorySpace>::empty()`
+# `ArborX::DistributedTree<MemorySpace, Value, IndexableGetter, BoundingVolume>::empty()`
 ```C++
 KOKKOS_FUNCTION bool empty() const noexcept;
 ```
-Checks if the global tree has no leaves.
+Checks if the global tree has no leaves on all ranks.
 ## Parameters
 (none)
 ## Return value
@@ -13,4 +13,4 @@ Checks if the global tree has no leaves.
 Constant.
 ## See also
 [`size`](ArborX%3A%3ADistributedTree%3A%3Asize)
-: returns the number of leaves.
+: returns the number of leaves on all ranks.

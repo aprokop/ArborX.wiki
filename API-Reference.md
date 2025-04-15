@@ -6,6 +6,8 @@
 
 [Access traits](ArborX%3A%3AAccessTraits)
 
+[[Geometries]]
+
 [[Callbacks]]
 
 [[DBSCAN]]

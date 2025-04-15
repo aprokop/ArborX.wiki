@@ -1,7 +1,7 @@
 [`ArborX`](Home) / [Spatial indexes](SpatialIndexes)
 
 # `ArborX::BruteForce`
-Defined in header [`<ArborX_BruteForce.hpp>`](https://github.com/arborx/ArborX/blob/master/src/ArborX_BruteForce.hpp)
+Defined in header [`<ArborX_BruteForce.hpp>`](https://github.com/arborx/ArborX/blob/master/src/spatial/ArborX_BruteForce.hpp)
 ```C++
 template <typename MemorySpace>
 class BruteForce;

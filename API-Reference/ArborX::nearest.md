@@ -18,3 +18,15 @@ Generate a nearest predicate to perform a $k$-nearest neighbors search with in a
 ```C++
 auto nearest_five_to_origin_pred = ArborX::nearest(ArborX::Point{0.f, 0.f, 0.f}, 5);
 ```
+
+## Helper functions
+ArborX provides a helper function to create `nearest` queries from a set of
+user geometries (which could be provided through [Access
+traits](ArborX%3A%3AAccessTraits)):
+```C++
+using Geometries = Kokkos::View<Geometry*>;
+Geometries geometries("geometries", 5);
+int k = 3;
+auto predicates = ArborX::Experimental::make_nearest(geometries, k);
+```
+This is equivalent to creating a set of predicates `nearest(AccessTraits<Geometries>::get(i), k)`.

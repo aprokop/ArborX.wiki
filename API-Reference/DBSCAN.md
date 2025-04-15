@@ -1,7 +1,7 @@
 [`ArborX`](Home)
 
 # `ArborX::dbscan`
-Defined in header [`<ArborX_DBSCAN.hpp>`](https://github.com/arborx/ArborX/blob/master/src/ArborX_DBSCAN.hpp)
+Defined in header [`<ArborX_DBSCAN.hpp>`](https://github.com/arborx/ArborX/blob/master/src/cluster/ArborX_DBSCAN.hpp)
 ```C++
 template <typename ExecutionSpace, typename Primitives>
 Kokkos::View<int *, typename ArborX::AccessTraits<Primitives>::memory_space>

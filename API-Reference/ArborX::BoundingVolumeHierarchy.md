@@ -1,7 +1,7 @@
 [`ArborX`](Home) / [Spatial indexes](SpatialIndexes)
 
 # `ArborX::BVH`
-Defined in header [`<ArborX_LinearBVH.hpp>`](https://github.com/arborx/ArborX/blob/master/src/ArborX_LinearBVH.hpp)
+Defined in header [`<ArborX_LinearBVH.hpp>`](https://github.com/arborx/ArborX/blob/master/src/spatial/ArborX_LinearBVH.hpp)
 ```C++
 template <typename MemorySpace, typename Value, typename IndexableGetter, typename BoundingVolume>
 class BoundingVolumeHierarchy;

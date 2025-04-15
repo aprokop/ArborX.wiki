@@ -1,7 +1,7 @@
 [`ArborX`](Home)
 
 # `ArborX::AccessTraits`
-Defined in header [`<ArborX_AccessTraits.hpp>`](https://github.com/arborx/ArborX/blob/master/src/details/ArborX_AccessTraits.hpp)
+Defined in header [`<ArborX_AccessTraits.hpp>`](https://github.com/arborx/ArborX/tree/v1.7/src/details/ArborX_AccessTraits.hpp)
 
 ```C++
 template <typename T, typename Tag, typename Enable=void>

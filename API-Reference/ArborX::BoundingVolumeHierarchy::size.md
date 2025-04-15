@@ -1,6 +1,6 @@
 [`ArborX`](Home) / [Spatial indexes](SpatialIndexes) / [`ArborX::BVH`](ArborX%3A%3ABoundingVolumeHierarchy)
 
-# `ArborX::BVH<MemorySpace>::size()`
+# `ArborX::BVH<MemorySpace, Value, IndexableGetter, BoundingVolume>::size()`
 ```C++
 KOKKOS_FUNCTION size_type size() const noexcept;
 ```
@@ -13,6 +13,6 @@ The number of leaves in the tree.
 Constant.
 ## See also
 [`empty`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Aempty)
-: checks whether the tree is empty.  
+: checks whether the tree is empty.
 [`bounds`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Abounds)
 : returns the bounding volume that contains all leaves.

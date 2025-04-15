@@ -2,11 +2,19 @@
 
 ArborX provides data structures called spatial indexes which may be used to accelerate searching for objects in space.
 
-Current version of ArborX implements two spatial indexes.
+Current version of ArborX implements two local and one distributed spatial indexes.
 
 [ArborX::BoundingVolumeHierarchy](ArborX%3A%3ABoundingVolumeHierarchy)
 
 [ArborX::BruteForce](ArborX%3A%3ABruteForce)
+
+[ArborX::DistributedTree](ArborX%3A%3ADistributedTree)
+
+Note: for older API used in ArborX prior to version 2.0, see
+
+[ArborX::BoundingVolumeHierarchy](v1/ArborX%3A%3ABoundingVolumeHierarchy)
+
+[ArborX::BruteForce](v1/ArborX%3A%3ABruteForce)
 
 ## Complexity
 

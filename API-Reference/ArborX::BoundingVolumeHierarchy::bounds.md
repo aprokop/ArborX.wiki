@@ -1,14 +1,14 @@
 [`ArborX`](Home) / [Spatial indexes](SpatialIndexes) / [`ArborX::BVH`](ArborX%3A%3ABoundingVolumeHierarchy)
 
-# `ArborX::BVH<MemorySpace>::bounds()`
+# `ArborX::BVH<MemorySpace, Value, IndexableGetter, BoundingVolume>::bounds()`
 ```C++
 KOKKOS_FUNCTION bounding_volume_type bounds() const noexcept;
 ```
-Returns the smallest axis-aligned box able to contain all leaves stored in the tree.
+Returns a bounding volume of type `BoundingVolume` containing all leaves stored in the tree.
 ## Parameters
 (none)
 ## Return value
-The smallest bounding volume that contains all leaves stored in the tree or an invalid bounding volume if the tree is empty.
+A bounding volume containing all leaves stored in the tree or an invalid bounding volume if the tree is empty.
 ## Complexity
 Constant.
 ## See also

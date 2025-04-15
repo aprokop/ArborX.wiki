@@ -3,28 +3,42 @@
 # `ArborX::BVH`
 Defined in header [`<ArborX_LinearBVH.hpp>`](https://github.com/arborx/ArborX/blob/master/src/ArborX_LinearBVH.hpp)
 ```C++
-template <typename MemorySpace>
+template <typename MemorySpace, typename Value, typename IndexableGetter, typename BoundingVolume>
 class BoundingVolumeHierarchy;
 ```
 
 The class template `ArborX::BoundingVolumeHierarchy` is a tree data structure that can be used to accelerate the search for geometrical objects in space.
 
+<!--
 ArborX defines the `ArborX::BVH` alias template for convenience.
 ```C++
-template <typename MemorySpace>
-using BVH = BoundingVolumeHierarchy<MemorySpace>;
+template <typename MemorySpace, typename Value, typename IndexableGetter, typename BoundingVolume>
+using BVH = BoundingVolumeHierarchy<MemorySpace, Value, IndexableGetter, BoundingVolume>;
 ```
+-->
 
 ## Template parameter
 `MemorySpace`
-: A valid Kokkos memory space.
+: valid Kokkos memory space
+
+`Value`
+: type of objects stored in the container
+
+`IndexableGetter`
+: function extracting `Indexable` from `Value`
+
+`BoundingVolume`
+: bounding volume used for internal nodes
 
 ## Member types
 Member type | Definition
 --- | ---
 `memory_space` | `MemorySpace`
+`value_type` | `Value`
 `size_type` | `MemorySpace::size_type`
-`bounding_volume_type` | `ArborX::Box`
+`bounding_volume_type` | `BoundingVolume`
+`indexable_getter_type` | `IndexableGetter`
+
 
 ## Member functions
 | | |

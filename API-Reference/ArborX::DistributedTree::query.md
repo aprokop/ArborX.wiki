@@ -78,7 +78,7 @@ Following the usual convention, `offsets(n) == values.size()`, where `n` is the 
 ## Exceptions
 Memory allocation with Kokkos may throw.
 ## Notes
-`query()` must be called by all MPI ranks related to the given MPI communicator collectively.
+`query()` must be called by all MPI ranks in the MPI communicator that was used in the `DistributedTree` constructor.
 
 ## Example
 ## See also

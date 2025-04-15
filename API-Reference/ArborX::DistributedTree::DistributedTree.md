@@ -32,7 +32,7 @@ DistributedTree(MPI_Comm comm, ExecutionSpace const& space, Values const& values
 ## Exceptions
 Memory allocation with Kokkos may throw.
 ## Notes
-The constructor must be called by all MPI ranks related to the given MPI communicator collectively.
+The constructor must be called by all MPI ranks related in the provided MPI communicator.
 
 ## Example
 ```C++

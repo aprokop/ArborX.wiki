@@ -31,5 +31,5 @@ Current version of ArborX implements two local and one distributed spatial index
 | Data structure | Spatial queries | Nearest queries |
 | -- | -- | -- |
 | [BoundingVolumeHierarchy](ArborX%3A%3ABoundingVolumeHierarchy) | :heavy_check_mark: | :heavy_check_mark: |
-| [BruteForce](ArborX%3A%3ABruteForce) | :heavy_check_mark: | :x: |
+| [BruteForce](ArborX%3A%3ABruteForce) | :heavy_check_mark: | :heavy_check_mark: |
 | [DistributedTree](ArborX%3A%3ADistributedTree) | :heavy_check_mark: | :heavy_check_mark: |

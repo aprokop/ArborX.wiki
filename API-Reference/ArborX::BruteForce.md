@@ -1,5 +1,9 @@
 [`ArborX`](Home) / [Spatial indexes](SpatialIndexes)
 
+> [!Note]
+> For ArborX 1.x, see
+> [ArborX::BruteForce (v1)](v1-ArborX%3A%3ABruteForce))
+
 # `ArborX::BruteForce`
 Defined in header [`<ArborX_BruteForce.hpp>`](https://github.com/arborx/ArborX/blob/master/src/spatial/ArborX_BruteForce.hpp)
 ```C++

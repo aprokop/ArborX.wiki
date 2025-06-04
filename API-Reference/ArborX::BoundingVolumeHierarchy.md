@@ -1,5 +1,9 @@
 [`ArborX`](Home) / [Spatial indexes](SpatialIndexes)
 
+> [!Note]
+> For ArborX 1.x, see
+> [ArborX::BoundingVolumeHierarchy (v1)](v1-ArborX%3A%3ABoundingVolumeHierarchy)
+
 # `ArborX::BVH`
 Defined in header [`<ArborX_LinearBVH.hpp>`](https://github.com/arborx/ArborX/blob/master/src/spatial/ArborX_LinearBVH.hpp)
 ```C++

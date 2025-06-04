@@ -1,4 +1,4 @@
-[`ArborX`](Home) / [Spatial indexes](SpatialIndexes) / [`ArborX::BruteForce`](ArborX%3A%3ABruteForce)
+[`ArborX`](Home) / [Spatial indexes](SpatialIndexes) / [`ArborX::BruteForce`](v1-ArborX%3A%3ABruteForce)
 
 # `ArborX::BruteForce<MemorySpace>::bounds()`
 ```C++

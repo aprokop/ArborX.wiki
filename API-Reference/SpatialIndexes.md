@@ -11,12 +11,10 @@ Current version of ArborX implements two local and one distributed spatial index
 [ArborX::DistributedTree](ArborX%3A%3ADistributedTree)
 
 > [!Note]
-> ArborX 2.0 broke backwards compatibility. For API1 used in ArborX 1.x, see
-> [ArborX::BoundingVolumeHierarchy (v1)](v1/ArborX%3A%3ABoundingVolumeHierarchy)
-> [ArborX::BruteForce (v2)](v1/ArborX%3A%3ABruteForce)
-> Also, see [API2 Migration Guide](MigrationGuide)
-
-[[ArborX::DistributedTree]]
+> ArborX 2.0 broke backwards compatibility. For APIv1 used in ArborX 1.x, see
+> [ArborX::BoundingVolumeHierarchy (v1)](v1-ArborX%3A%3ABoundingVolumeHierarchy) and
+> [ArborX::BruteForce (v2)](v1-ArborX%3A%3ABruteForce).
+> Also, see [APIv2 Migration Guide](MigrationGuide)
 
 ## Complexity
 

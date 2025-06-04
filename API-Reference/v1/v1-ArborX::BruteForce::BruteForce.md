@@ -1,4 +1,4 @@
-[`ArborX`](Home) / [Spatial indexes](SpatialIndexes) / [`ArborX::BruteForce`](ArborX%3A%3ABruteForce)
+[`ArborX`](Home) / [Spatial indexes](SpatialIndexes) / [`ArborX::BruteForce`](v1-ArborX%3A%3ABruteForce)
 
 # `ArborX::BruteForce<MemorySpace>::BruteForce`
 ```C++
@@ -16,7 +16,7 @@ BruteForce(ExecutionSpace const& space, Primitives const& primitives); // (2)
 : geometrical objects one wishes to index.
 #### Type requirements
 * `MemorySpace` must be accessible from `ExecutionSpace`. (`Kokkos::SpaceAccessibility<ExecutionSpace, MemorySpace>::accessible` must be `true`.)
-* A specialization of [`ArborX::AccessTraits`](ArborX%3A%3AAccessTraits) must match `Primitives` as the first template argument and `ArborX::PrimitivesTag` as second argument.
+* A specialization of [`ArborX::AccessTraits`](v1-ArborX%3A%3AAccessTraits) must match `Primitives` as the first template argument and `ArborX::PrimitivesTag` as second argument.
 * The return type of `ArborX::AccessTraits<Primitives,ArborX::PrimitivesTag>::get()` must decay either to `ArborX::Point` or `ArborX::Box`.
 ArborX provides specializations for Kokkos views but a user may specialize it for their types.
 
@@ -29,7 +29,7 @@ Memory allocation with Kokkos may throw.
 ## Example
 
 ## See also
-[`query`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Aquery)
+[`query`](v1-ArborX%3A%3ABoundingVolumeHierarchy%3A%3Aquery)
 : search for all primitives that meet some predicates.
-[`bounds`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Abounds)
+[`bounds`](v1-ArborX%3A%3ABoundingVolumeHierarchy%3A%3Abounds)
 : returns the box that contains all leaves.

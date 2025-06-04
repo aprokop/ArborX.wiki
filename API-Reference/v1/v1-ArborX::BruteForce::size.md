@@ -1,4 +1,4 @@
-[`ArborX`](Home) / [Spatial indexes](SpatialIndexes) / [`ArborX::BruteForce`](ArborX%3A%3ABruteForce)
+[`ArborX`](Home) / [Spatial indexes](SpatialIndexes) / [`ArborX::BruteForce`](v1-ArborX%3A%3ABruteForce)
 
 # `ArborX::BruteForce<MemorySpace>::size()`
 ```C++
@@ -12,5 +12,5 @@ The number of elements in the data structure.
 ## Complexity
 Constant.
 ## See also
-[`empty`](ArborX%3A%3ABruteForce%3A%3Aempty)
+[`empty`](v1-ArborX%3A%3ABruteForce%3A%3Aempty)
 : checks whether the data structure is empty.

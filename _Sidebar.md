@@ -1,5 +1,6 @@
 * **[[Home]]**
 * **[[Build]]**
+* **[API migration guide (v1.x -> v2.x)](MigrationGuide)**
 * **[API reference](API-Reference)**
   * [Spatial indexes](SpatialIndexes)
     * [ArborX::BVH](ArborX%3A%3ABoundingVolumeHierarchy)

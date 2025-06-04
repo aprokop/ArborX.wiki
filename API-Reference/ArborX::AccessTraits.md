@@ -1,5 +1,9 @@
 [`ArborX`](Home)
 
+> [!Note]
+> For ArborX 1.x, see
+> [ArborX::AccessTraits (v1)](v1-ArborX%3A%3AAccessTraits))
+
 # `ArborX::AccessTraits`
 Defined in header [`<ArborX_AccessTraits.hpp>`](https://github.com/arborx/ArborX/blob/master/src/spatial/detail/ArborX_AccessTraits.hpp)
 

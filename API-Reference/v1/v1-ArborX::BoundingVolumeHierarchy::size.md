@@ -1,4 +1,4 @@
-[`ArborX`](Home) / [Spatial indexes](SpatialIndexes) / [`ArborX::BVH`](ArborX%3A%3ABoundingVolumeHierarchy)
+[`ArborX`](Home) / [Spatial indexes](SpatialIndexes) / [`ArborX::BVH`](v1-ArborX%3A%3ABoundingVolumeHierarchy)
 
 # `ArborX::BVH<MemorySpace>::size()`
 ```C++
@@ -12,7 +12,7 @@ The number of leaves in the tree.
 ## Complexity
 Constant.
 ## See also
-[`empty`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Aempty)
+[`empty`](v1-ArborX%3A%3ABoundingVolumeHierarchy%3A%3Aempty)
 : checks whether the tree is empty.
-[`bounds`](ArborX%3A%3ABoundingVolumeHierarchy%3A%3Abounds)
+[`bounds`](v1-ArborX%3A%3ABoundingVolumeHierarchy%3A%3Abounds)
 : returns the bounding volume that contains all leaves.

@@ -105,4 +105,4 @@ bvh.query(space, predicates, ExtractIndex{}, indices, offsets);
 
 If one desires to be able to build code against both versions of ArborX,
 `ARBORX_VERSION` macro can be used to distinguish whether the code is built
-against APIv1 (`ARBORX_VERSION < 2000`) or APIv2 (`ARBORX_VERSION >= 2000`).
+against APIv1 (`ARBORX_VERSION < 20000`) or APIv2 (`ARBORX_VERSION >= 20000`).

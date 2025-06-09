@@ -93,12 +93,15 @@ struct ExtractIndex
   }
 };
 
+Primitives primitives;
+using Value = ...; // return type of ArborX::AccessTraits<Primitives>::get()
 
-BoundingVolumeHierarchy bvh(space, ArborX::Experimental::attach_indices(primitives));
+// The template arguments could be omitted (to make use of deduction guides)
+BoundingVolumeHierarchy<MemorySpace, ArborX::PairValueIndex<Value,int>>
+  bvh(space, ArborX::Experimental::attach_indices(primitives));
 Kokkos::View<int*> offsets("offsets", 0);
 Kokkos::View<int*> indices("indices", 0);
 bvh.query(space, predicates, ExtractIndex{}, indices, offsets);
-
 ```
 
 ## ARBORX_VERSION

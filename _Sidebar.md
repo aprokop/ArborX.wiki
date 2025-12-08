@@ -12,6 +12,7 @@
   * [Access traits](ArborX%3A%3AAccessTraits)
   * [[Callbacks]]
   * [[DBSCAN]]
+  * [[MovingLeastSquares]]
 * **[[Testing]]**
 * **[Code Style](CodeStyle)**
 * [[Glossary]]

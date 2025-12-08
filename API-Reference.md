@@ -11,3 +11,5 @@
 [[Callbacks]]
 
 [[DBSCAN]]
+
+[[MovingLeastSquares]]

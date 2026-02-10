@@ -43,7 +43,7 @@ Specialization of `tag` describes the type of the geometry.
 ## Provided Geometries
 
 Currently, ArborX provides the following geometries:
-- box (axis-aligned)
+- [`Box`](Geometries%3A%3ABox) (axis-aligned)
 - ellipsoid (EXPERIMENTAL]
 - k-DOP [EXPERIMENTAL]
 - point

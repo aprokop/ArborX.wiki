@@ -46,7 +46,7 @@ Currently, ArborX provides the following geometries:
 - [`Box`](Geometries%3A%3ABox) (axis-aligned)
 - ellipsoid (EXPERIMENTAL]
 - k-DOP [EXPERIMENTAL]
-- point
+- [`Point`](Geometries%3A%3APoint)
 - ray [EXPERIMENTAL]
 - segment [EXPERIMENTAL]
 - sphere

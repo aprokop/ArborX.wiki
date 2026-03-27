@@ -1,0 +1,26 @@
+[`ArborX`](Home) / [`Geometries`](Geometries)
+
+# `ArborX::Point`
+Defined in header [`<ArborX_Point.hpp>`](https://github.com/arborx/ArborX/blob/master/src/geometry/ArborX_Point.hpp)
+```C++
+template <int DIM, class Coordinate = float>
+struct Point;
+```
+
+The class template `ArborX::Point` defines a point.
+
+## Template parameter
+`DIM`
+: dimension of the point
+
+`Coordinate`
+: type of vertex coordinates: float or double
+
+## Member types
+None
+
+## Member functions
+| | |
+|-|-|
+|[`(constructor)`](Geometries%3A%3APoint%3A%3APoint)| constructs the point |
+|[`operator[]`](Geometries%3A%3APoint%3A%3Aaccess_operator) | returns a reference to the element at a specified location |

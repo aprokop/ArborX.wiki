@@ -1,4 +1,4 @@
-[`ArborX`](Home) / [`Geometries`](Geometries)
+[`ArborX`](Home) / [Geometries](Geometries)
 
 # `ArborX::Point`
 Defined in header [`<ArborX_Point.hpp>`](https://github.com/arborx/ArborX/blob/master/src/geometry/ArborX_Point.hpp)
@@ -7,14 +7,14 @@ template <int DIM, class Coordinate = float>
 struct Point;
 ```
 
-The class template `ArborX::Point` defines a point.
+The class template `ArborX::Point` defines a multi-dimensional point.
 
 ## Template parameter
 `DIM`
 : dimension of the point
 
 `Coordinate`
-: type of vertex coordinates: float or double
+: type of vertex coordinates (e.g., float or double)
 
 ## Member types
 None

@@ -43,12 +43,12 @@ Specialization of `tag` describes the type of the geometry.
 ## Provided Geometries
 
 Currently, ArborX provides the following geometries:
-- [`Box`](Geometries%3A%3ABox) (axis-aligned)
-- ellipsoid (EXPERIMENTAL]
-- k-DOP [EXPERIMENTAL]
 - [`Point`](Geometries%3A%3APoint)
-- ray [EXPERIMENTAL]
-- segment [EXPERIMENTAL]
-- sphere
-- tetrahedron [EXPERIMENTAL]
-- triangle
+- [`Box`](Geometries%3A%3ABox) (axis-aligned)
+- `Sphere`
+- `Triangle`
+- `KDOP` [EXPERIMENTAL]
+- `Ellipsoid` (EXPERIMENTAL]
+- `Ray` [EXPERIMENTAL]
+- `Segment` [EXPERIMENTAL]
+- `Tetrahedron` [EXPERIMENTAL]

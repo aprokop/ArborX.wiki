@@ -8,6 +8,5 @@ constexpr auto &operator[](unsigned int i); // (1)
 KOKKOS_FUNCTION
 constexpr auto const &operator[](unsigned int i) const; // (2)
 ```
-1) Returns a reference to the element located in `i`. This can be used to modify the
-coordinates of the point.
-2) Returns a constant reference to  the element located in `i`.
+1) Returns a reference to the value in the i-th dimension. This can be used to modify the coordinates of the point.
+2) Returns a constant reference to the value in the i-th dimension.
